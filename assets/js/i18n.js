@@ -14,6 +14,10 @@ const translations = {
     navTeam: "Our Team",
     navContact: "Contact",
     navCta: "Start a project",
+    waLabel: "Chat on WhatsApp",
+    waLabelShort: "WhatsApp",
+    waContactLabel: "WHATSAPP",
+    waContactNote: "The fastest way to reach us. Messages are answered on working days.",
     langLabel: "Language",
     menuLabel: "Open menu",
 
@@ -262,6 +266,10 @@ const translations = {
     navTeam: "الفريق",
     navContact: "تواصل معنا",
     navCta: "ابدأ مشروعك",
+    waLabel: "تواصل عبر واتساب",
+    waLabelShort: "واتساب",
+    waContactLabel: "واتساب",
+    waContactNote: "أسرع طريقة للوصول إلينا. نرد على الرسائل في أيام العمل.",
     langLabel: "اللغة",
     menuLabel: "فتح القائمة",
 

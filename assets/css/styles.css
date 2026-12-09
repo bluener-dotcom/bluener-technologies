@@ -963,3 +963,41 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
 .project-list { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; }
 .project-list li { position: relative; padding-inline-start: 22px; color: var(--muted); font-size: 14px; line-height: 1.8; }
 .project-list li::before { content: ""; position: absolute; inset-inline-start: 0; top: 10px; width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); }
+
+/* --------------------------------------------------- whatsapp contact */
+
+.contact-item .ci-icon svg { width: 18px; height: 18px; fill: currentColor; display: block; }
+
+.wa-float {
+  position: fixed;
+  inset-inline-end: 18px;
+  inset-block-end: 18px;
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px 12px 14px;
+  border-radius: 999px;
+  background: var(--blue);
+  border: 1px solid rgba(34, 211, 238, .42);
+  color: #fff;
+  font-weight: 700;
+  font-size: 13.5px;
+  letter-spacing: .01em;
+  text-decoration: none;
+  box-shadow: 0 14px 34px rgba(4, 12, 24, .55), 0 0 0 6px rgba(37, 99, 235, .08);
+  transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+}
+.wa-float:hover {
+  transform: translateY(-2px);
+  background: #1d4ed8;
+  box-shadow: 0 18px 40px rgba(4, 12, 24, .6), 0 0 0 8px rgba(34, 211, 238, .1);
+}
+.wa-float .wa-icon { width: 22px; height: 22px; fill: currentColor; flex-shrink: 0; display: block; }
+.wa-float-text { white-space: nowrap; }
+
+@media (max-width: 760px) {
+  .wa-float { width: 54px; height: 54px; padding: 0; justify-content: center; inset-inline-end: 14px; inset-block-end: 14px; }
+  .wa-float-text { display: none; }
+  .wa-float .wa-icon { width: 26px; height: 26px; }
+}
