@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bluener-dotcom.github.io/bluener-technologies/sitemap.xml
