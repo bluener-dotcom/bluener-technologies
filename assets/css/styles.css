@@ -92,8 +92,10 @@ ul { margin: 0; padding: 0; list-style: none; }
   gap: 22px;
 }
 
-.brand { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
-.brand-mark { width: 43px; height: 43px; color: #168cff; flex-shrink: 0; }
+/* The lockup is a logo, not text: keep it left-to-right in both languages so the
+   mark never ends up on the wrong side of the wordmark in RTL. */
+.brand { display: flex; align-items: center; gap: 10px; flex-shrink: 0; direction: ltr; }
+.brand-mark { width: 43px; height: 43px; color: #168cff; flex-shrink: 0; direction: ltr; unicode-bidi: isolate; transform: none; }
 .brand-type { display: flex; flex-direction: column; line-height: 1.05; }
 .brand-type strong { font-size: 18px; letter-spacing: .12em; }
 .brand-type small { font-size: 9px; color: var(--cyan); letter-spacing: .34em; margin-top: 5px; }
