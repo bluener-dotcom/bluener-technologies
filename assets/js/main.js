@@ -362,6 +362,11 @@
 
       paintProject();
 
+      // The service is chosen once, on arrival. It is never re-applied on a
+      // language change, and the visitor can change it like any other field.
+      var serviceField = form.elements.service;
+      if (project.service && serviceField) serviceField.value = project.service;
+
       messageField.addEventListener("input", function () { projectEdited = true; });
 
       document.addEventListener("bluener:lang", function () {
@@ -372,6 +377,11 @@
         messageField.value = "";
         projectEdited = false;
         contextBox.hidden = true;
+        // Put the service back only if the visitor left it on the project's own
+        // choice; a different choice of theirs is left alone.
+        if (project.service && form.elements.service && form.elements.service.value === project.service) {
+          form.elements.service.value = "";
+        }
         try {
           var url = new URL(location.href);
           url.searchParams.delete(paramName);

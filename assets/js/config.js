@@ -49,6 +49,8 @@ const PROJECT_CONFIG = {
   projects: {
     edupath: {
       name: { en: "EduPath Academy", ar: "أكاديمية EduPath" },
+      // Must match the value of an <option> in the contact form's service list.
+      service: "Web Development",
       message: {
         en: "Hello, I would like a project similar to EduPath Academy. Here is what I have in mind: ",
         ar: "مرحبًا، أرغب في مشروع مشابه لمشروع أكاديمية EduPath. وهذا ما أفكر فيه: "
