@@ -618,6 +618,10 @@ html[dir="rtl"] .project-visit .visit-arrow { transform: scaleX(-1); }
 .price-table .p-offer.is-none { color: #8ea6c0; font-weight: 600; }
 .price-offer { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; padding: 14px 18px; border-radius: 10px; border: 1px solid rgba(34, 211, 238, .25); border-inline-start: 3px solid var(--cyan); background: rgba(34, 211, 238, .06); font-size: 13.5px; color: #cfe0f2; }
 .price-offer strong { color: #fff; }
+.price-other { margin-top: 18px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 10px; background: rgba(16, 36, 61, .4); font-size: 13.5px; color: #cfe0f2; }
+.price-other strong { display: block; color: #fff; margin-bottom: 8px; }
+.price-other p { margin: 0 0 10px; line-height: 1.7; }
+.price-other .text-link { font-size: 13px; }
 .home-price-line { margin-top: 14px; font-size: 13px; color: var(--muted); }
 .home-price-line a { margin-inline-start: 6px; }
 .service-extra { grid-column: 1 / -1; margin-top: 6px; padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(8, 22, 41, .35); }
