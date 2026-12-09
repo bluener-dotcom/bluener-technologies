@@ -602,6 +602,7 @@ html[dir="rtl"] .project-visit .visit-arrow { transform: scaleX(-1); }
 /* ---------------------------------------------------------------- process */
 
 .process-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; counter-reset: step; }
+.process-grid--four { grid-template-columns: repeat(4, 1fr); }
 .process-step {
   position: relative;
   padding: 26px 20px 24px;
@@ -879,6 +880,7 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
   .why-grid { grid-template-columns: repeat(2, 1fr); }
   .values-cards { grid-template-columns: repeat(3, 1fr); }
   .process-grid { grid-template-columns: repeat(3, 1fr); }
+  .process-grid--four { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 30px; }
 }
 
