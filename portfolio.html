@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — Bluener Technologies</title>
+  <meta name="description" content="The work of the Bluener Technologies team, including clearly labelled concept projects.">
+  <meta name="theme-color" content="#081629">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bluener Technologies">
+  <meta property="og:title" content="Portfolio — Bluener Technologies">
+  <meta property="og:description" content="The work of the Bluener Technologies team, including clearly labelled concept projects.">
+  <meta property="og:image" content="assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=12">
+  <script>
+    (function () {
+      var l = "ar";
+      try { l = localStorage.getItem("bluener-lang") || "ar"; } catch (e) {}
+      var h = document.documentElement;
+      h.setAttribute("lang", l);
+      h.setAttribute("dir", l === "ar" ? "rtl" : "ltr");
+      if (l === "ar") {
+        h.className += " i18n-pending";
+        setTimeout(function () { h.classList.remove("i18n-pending"); }, 2500);
+      }
+    })();
+  </script>
+</head>
+<body data-page="Portfolio">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Bluener Technologies — home">
+        <svg class="brand-mark" viewBox="0 0 52 52" role="img" aria-label="Bluener BN logo">
+          <path d="M8 38V14c0-3 2-5 5-5h13c8 0 12 4 12 10 0 4-2 7-6 8 5 1 8 4 8 9 0 7-5 11-14 11H13c-3 0-5-3-5-6Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M18 18h8c3 0 5 1 5 4s-2 4-5 4h-8m0 8h10c3 0 5 1 5 4s-2 4-5 4H18" fill="none" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M4 40 42 10" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-type"><strong>BLUENER</strong><small>TECHNOLOGIES</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="services.html" data-i18n="navServices">Services</a>
+        <a href="portfolio.html" aria-current="page" data-i18n="navPortfolio">Portfolio</a>
+        <a href="about.html" data-i18n="navAbout">About Us</a>
+        <a href="team.html" data-i18n="navTeam">Our Team</a>
+        <a href="contact.html" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="langLabel">
+          <button type="button" data-lang-btn="ar" aria-pressed="false">AR</button>
+          <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+        </div>
+        <a class="button button-small" href="contact.html#project-form" data-i18n="navCta">Start a project</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu" data-i18n-aria="menuLabel"><span></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" data-mobile-nav aria-label="Mobile navigation">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="services.html" data-i18n="navServices">Services</a>
+        <a href="portfolio.html" aria-current="page" data-i18n="navPortfolio">Portfolio</a>
+        <a href="about.html" data-i18n="navAbout">About Us</a>
+        <a href="team.html" data-i18n="navTeam">Our Team</a>
+        <a href="contact.html" data-i18n="navContact">Contact</a>
+        <a class="button button-block" href="contact.html#project-form" data-i18n="navCta">Start a project</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumbs">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <span class="sep">/</span>
+          <span data-i18n="navPortfolio">Portfolio</span>
+        </div>
+        <span class="section-kicker" data-i18n="portfolioKicker">PORTFOLIO</span>
+        <h1 data-i18n="portfolioTitle">Our <span>work.</span></h1>
+        <p class="lead" data-i18n="portfolioLead">We publish only work we actually did.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice reveal">
+          <strong data-i18n="portfolioNoteTitle">This gallery is still being filled</strong>
+          <p style="margin-top:10px" data-i18n="portfolioNoteText">Real projects will appear here as they are completed.</p>
+        </div>
+
+        <article class="project-card reveal" style="margin-top:32px">
+          <div class="project-art" aria-hidden="true">
+            <div class="project-browser">
+              <div class="browser-bar"><i></i><i></i><i></i><span>edupath.academy</span></div>
+              <div class="edu-layout">
+                <div class="edu-sidebar"></div>
+                <div class="edu-content"><b>Learn without limits.</b><small>Explore courses built for your future.</small>
+                  <div class="edu-blocks"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+            </div>
+            <span class="project-orbit"></span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag" data-i18n="eduTag">TEAM CONCEPT / EDUCATION</span>
+            <h3 data-i18n="eduTitle">EduPath Academy</h3>
+            <p data-i18n="eduText">A multi-page academy website concept.</p>
+            <div class="tech-tags"><span data-i18n="eduMetaTech">HTML · CSS · JavaScript</span></div>
+            <div class="tech-tags"><span data-i18n="eduMetaRole">Design and front-end build by the Bluener team</span></div>
+            <p class="disclaimer" data-i18n="eduDisclaimer">Internal concept project — not commissioned by a client.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-kicker" data-i18n="portfolioKicker">PORTFOLIO</span>
+            <h2 data-i18n="portfolioNextTitle">What appears here next</h2>
+          </div>
+          <p data-i18n="portfolioNextText">When a project is finished, this page gets the real screenshots.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-slot reveal">
+            <div class="slot-art" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8M12 18v3"/></svg>
+            </div>
+            <div class="slot-body">
+              <span class="slot-badge" data-i18n="slotBadge">RESERVED</span>
+              <h3 data-i18n="slot1Title">Project slot 01</h3>
+              <p data-i18n="slotText">Reserved for a completed project.</p>
+              <div class="slot-meta">
+                <span><b data-i18n="slotCat">Category</b> — <span data-i18n="slotCatValue">To be added</span></span>
+                <span><b data-i18n="slotTech">Technology</b> — <span data-i18n="slotTechValue">To be added</span></span>
+                <span><b data-i18n="slotRole">Team role</b> — <span data-i18n="slotRoleValue">To be added</span></span>
+              </div>
+            </div>
+          </article>
+          <article class="project-slot reveal">
+            <div class="slot-art" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8M12 18v3"/></svg>
+            </div>
+            <div class="slot-body">
+              <span class="slot-badge" data-i18n="slotBadge">RESERVED</span>
+              <h3 data-i18n="slot2Title">Project slot 02</h3>
+              <p data-i18n="slotText">Reserved for a completed project.</p>
+              <div class="slot-meta">
+                <span><b data-i18n="slotCat">Category</b> — <span data-i18n="slotCatValue">To be added</span></span>
+                <span><b data-i18n="slotTech">Technology</b> — <span data-i18n="slotTechValue">To be added</span></span>
+                <span><b data-i18n="slotRole">Team role</b> — <span data-i18n="slotRoleValue">To be added</span></span>
+              </div>
+            </div>
+          </article>
+          <article class="project-slot reveal">
+            <div class="slot-art" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8M12 18v3"/></svg>
+            </div>
+            <div class="slot-body">
+              <span class="slot-badge" data-i18n="slotBadge">RESERVED</span>
+              <h3 data-i18n="slot3Title">Project slot 03</h3>
+              <p data-i18n="slotText">Reserved for a completed project.</p>
+              <div class="slot-meta">
+                <span><b data-i18n="slotCat">Category</b> — <span data-i18n="slotCatValue">To be added</span></span>
+                <span><b data-i18n="slotTech">Technology</b> — <span data-i18n="slotTechValue">To be added</span></span>
+                <span><b data-i18n="slotRole">Team role</b> — <span data-i18n="slotRoleValue">To be added</span></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2 data-i18n="homeCtaBandTitle">Have a project in mind?</h2>
+            <p data-i18n="homeCtaBandText">Tell us what you are trying to build.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="button" href="contact.html#project-form" data-i18n="homeCtaBandBtn">Talk to us</a>
+            <a class="button button-ghost" href="services.html" data-i18n="homeCta2">Explore our services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Bluener Technologies — home">
+            <svg class="brand-mark" viewBox="0 0 52 52" role="img" aria-label="Bluener BN logo">
+          <path d="M8 38V14c0-3 2-5 5-5h13c8 0 12 4 12 10 0 4-2 7-6 8 5 1 8 4 8 9 0 7-5 11-14 11H13c-3 0-5-3-5-6Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M18 18h8c3 0 5 1 5 4s-2 4-5 4h-8m0 8h10c3 0 5 1 5 4s-2 4-5 4H18" fill="none" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M4 40 42 10" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+            <span class="brand-type"><strong>BLUENER</strong><small>TECHNOLOGIES</small></span>
+          </a>
+          <p data-i18n="footerAbout">A technology and software company building websites, digital solutions and user experiences for businesses and individuals.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footerExplore">Explore</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="navHome">Home</a></li>
+            <li><a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a></li>
+            <li><a href="about.html" data-i18n="navAbout">About Us</a></li>
+            <li><a href="team.html" data-i18n="navTeam">Our Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footerServices">Services</h4>
+          <ul>
+            <li><a href="services.html#web-development" data-i18n="svc1Title">Web Development</a></li>
+            <li><a href="services.html#ui-ux-design" data-i18n="svc2Title">UI/UX Design</a></li>
+            <li><a href="services.html#ecommerce" data-i18n="svc3Title">E-commerce Solutions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footerContact">Contact</h4>
+          <ul>
+            <li><a href="mailto:1bluener@gmail.com">1bluener@gmail.com</a></li>
+            <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+            <li data-i18n="footerSocialNote">Official social links to be published.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Bluener Technologies. <span data-i18n="footerRights">All rights reserved.</span></span>
+        <span class="footer-badge" data-i18n="footerNote">Bluener Technologies — Building What Comes Next.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js?v=12"></script>
+  <script src="assets/js/config.js?v=12"></script>
+  <script src="assets/js/main.js?v=12"></script>
+</body>
+</html>

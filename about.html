@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us — Bluener Technologies</title>
+  <meta name="description" content="Who Bluener Technologies is, what it stands for and how it works.">
+  <meta name="theme-color" content="#081629">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bluener Technologies">
+  <meta property="og:title" content="About Us — Bluener Technologies">
+  <meta property="og:description" content="Who Bluener Technologies is, what it stands for and how it works.">
+  <meta property="og:image" content="assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=12">
+  <script>
+    (function () {
+      var l = "ar";
+      try { l = localStorage.getItem("bluener-lang") || "ar"; } catch (e) {}
+      var h = document.documentElement;
+      h.setAttribute("lang", l);
+      h.setAttribute("dir", l === "ar" ? "rtl" : "ltr");
+      if (l === "ar") {
+        h.className += " i18n-pending";
+        setTimeout(function () { h.classList.remove("i18n-pending"); }, 2500);
+      }
+    })();
+  </script>
+</head>
+<body data-page="About">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Bluener Technologies — home">
+        <svg class="brand-mark" viewBox="0 0 52 52" role="img" aria-label="Bluener BN logo">
+          <path d="M8 38V14c0-3 2-5 5-5h13c8 0 12 4 12 10 0 4-2 7-6 8 5 1 8 4 8 9 0 7-5 11-14 11H13c-3 0-5-3-5-6Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M18 18h8c3 0 5 1 5 4s-2 4-5 4h-8m0 8h10c3 0 5 1 5 4s-2 4-5 4H18" fill="none" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M4 40 42 10" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-type"><strong>BLUENER</strong><small>TECHNOLOGIES</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="services.html" data-i18n="navServices">Services</a>
+        <a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a>
+        <a href="about.html" aria-current="page" data-i18n="navAbout">About Us</a>
+        <a href="team.html" data-i18n="navTeam">Our Team</a>
+        <a href="contact.html" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="langLabel">
+          <button type="button" data-lang-btn="ar" aria-pressed="false">AR</button>
+          <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+        </div>
+        <a class="button button-small" href="contact.html#project-form" data-i18n="navCta">Start a project</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu" data-i18n-aria="menuLabel"><span></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" data-mobile-nav aria-label="Mobile navigation">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="services.html" data-i18n="navServices">Services</a>
+        <a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a>
+        <a href="about.html" aria-current="page" data-i18n="navAbout">About Us</a>
+        <a href="team.html" data-i18n="navTeam">Our Team</a>
+        <a href="contact.html" data-i18n="navContact">Contact</a>
+        <a class="button button-block" href="contact.html#project-form" data-i18n="navCta">Start a project</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumbs">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <span class="sep">/</span>
+          <span data-i18n="navAbout">About Us</span>
+        </div>
+        <span class="section-kicker" data-i18n="aboutKicker">ABOUT US</span>
+        <h1 data-i18n="aboutTitle">Technology should make things <span>clearer.</span></h1>
+        <p class="lead" data-i18n="aboutLead">Bluener Technologies is a technology and software company.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <h2 data-i18n="storyTitle">Our story</h2>
+          </div>
+        </div>
+        <div class="stack-md reveal" style="max-width:760px">
+          <p class="lead" data-i18n="storyP1">Bluener began with a simple observation.</p>
+          <p class="lead" data-i18n="storyP2">We are at the beginning of that work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container">
+        <div class="about-cards">
+          <article class="why-card reveal" style="padding:32px 28px">
+            <b>01</b>
+            <h3 data-i18n="visionTitle">Vision</h3>
+            <p data-i18n="visionText">To become a trusted technology company.</p>
+          </article>
+          <article class="why-card reveal" style="padding:32px 28px">
+            <b>02</b>
+            <h3 data-i18n="missionTitle">Mission</h3>
+            <p data-i18n="missionText">To turn our clients' ideas into useful digital products.</p>
+          </article>
+        </div>
+
+        <div class="section-heading reveal" style="margin-top:72px">
+          <div>
+            <span class="section-kicker" data-i18n="valuesKicker">OUR VALUES</span>
+            <h2 data-i18n="valuesTitle">Five principles we <span>hold to.</span></h2>
+          </div>
+        </div>
+        <div class="values-cards">
+          <article class="why-card reveal"><b>01</b><h3 data-i18n="val1Title">Innovation</h3><p data-i18n="val1Text">We look for the better way.</p></article>
+          <article class="why-card reveal"><b>02</b><h3 data-i18n="val2Title">Precision</h3><p data-i18n="val2Text">Details are checked.</p></article>
+          <article class="why-card reveal"><b>03</b><h3 data-i18n="val3Title">Professionalism</h3><p data-i18n="val3Text">Clear scope, clear timelines.</p></article>
+          <article class="why-card reveal"><b>04</b><h3 data-i18n="val4Title">Simplicity</h3><p data-i18n="val4Text">The simplest solution that works.</p></article>
+          <article class="why-card reveal"><b>05</b><h3 data-i18n="val5Title">Trust</h3><p data-i18n="val5Text">We commit to what we can deliver.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-kicker" data-i18n="processKicker">HOW WE WORK</span>
+            <h2 data-i18n="processTitle">Five stages, <span>no surprises.</span></h2>
+          </div>
+          <p data-i18n="processIntro">Every project moves through the same stages.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-step reveal"><h3 data-i18n="pr1Title">Discovery</h3><p data-i18n="pr1Text">We understand the business.</p></article>
+          <article class="process-step reveal"><h3 data-i18n="pr2Title">Scope and proposal</h3><p data-i18n="pr2Text">A written scope, timeline and price.</p></article>
+          <article class="process-step reveal"><h3 data-i18n="pr3Title">Design</h3><p data-i18n="pr3Text">Structure, then interface.</p></article>
+          <article class="process-step reveal"><h3 data-i18n="pr4Title">Build</h3><p data-i18n="pr4Text">Development in stages.</p></article>
+          <article class="process-step reveal"><h3 data-i18n="pr5Title">Test and launch</h3><p data-i18n="pr5Text">Testing across devices.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container">
+        <div class="notice reveal">
+          <strong data-i18n="statusTitle">Where we stand today</strong>
+          <p style="margin-top:10px" data-i18n="statusText">Bluener is a newly founded company.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2 data-i18n="homeCtaBandTitle">Have a project in mind?</h2>
+            <p data-i18n="homeCtaBandText">Tell us what you are trying to build.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="button" href="contact.html#project-form" data-i18n="homeCtaBandBtn">Talk to us</a>
+            <a class="button button-ghost" href="services.html" data-i18n="homeCta2">Explore our services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Bluener Technologies — home">
+            <svg class="brand-mark" viewBox="0 0 52 52" role="img" aria-label="Bluener BN logo">
+          <path d="M8 38V14c0-3 2-5 5-5h13c8 0 12 4 12 10 0 4-2 7-6 8 5 1 8 4 8 9 0 7-5 11-14 11H13c-3 0-5-3-5-6Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M18 18h8c3 0 5 1 5 4s-2 4-5 4h-8m0 8h10c3 0 5 1 5 4s-2 4-5 4H18" fill="none" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M4 40 42 10" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+            <span class="brand-type"><strong>BLUENER</strong><small>TECHNOLOGIES</small></span>
+          </a>
+          <p data-i18n="footerAbout">A technology and software company building websites, digital solutions and user experiences for businesses and individuals.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footerExplore">Explore</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="navHome">Home</a></li>
+            <li><a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a></li>
+            <li><a href="about.html" data-i18n="navAbout">About Us</a></li>
+            <li><a href="team.html" data-i18n="navTeam">Our Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footerServices">Services</h4>
+          <ul>
+            <li><a href="services.html#web-development" data-i18n="svc1Title">Web Development</a></li>
+            <li><a href="services.html#ui-ux-design" data-i18n="svc2Title">UI/UX Design</a></li>
+            <li><a href="services.html#ecommerce" data-i18n="svc3Title">E-commerce Solutions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footerContact">Contact</h4>
+          <ul>
+            <li><a href="mailto:1bluener@gmail.com">1bluener@gmail.com</a></li>
+            <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+            <li data-i18n="footerSocialNote">Official social links to be published.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Bluener Technologies. <span data-i18n="footerRights">All rights reserved.</span></span>
+        <span class="footer-badge" data-i18n="footerNote">Bluener Technologies — Building What Comes Next.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js?v=12"></script>
+  <script src="assets/js/config.js?v=12"></script>
+  <script src="assets/js/main.js?v=12"></script>
+</body>
+</html>

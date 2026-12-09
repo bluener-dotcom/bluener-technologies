@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services — Bluener Technologies</title>
+  <meta name="description" content="Web development, UI/UX design and e-commerce solutions from Bluener Technologies.">
+  <meta name="theme-color" content="#081629">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bluener Technologies">
+  <meta property="og:title" content="Services — Bluener Technologies">
+  <meta property="og:description" content="Web development, UI/UX design and e-commerce solutions from Bluener Technologies.">
+  <meta property="og:image" content="assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=12">
+  <script>
+    (function () {
+      var l = "ar";
+      try { l = localStorage.getItem("bluener-lang") || "ar"; } catch (e) {}
+      var h = document.documentElement;
+      h.setAttribute("lang", l);
+      h.setAttribute("dir", l === "ar" ? "rtl" : "ltr");
+      if (l === "ar") {
+        h.className += " i18n-pending";
+        setTimeout(function () { h.classList.remove("i18n-pending"); }, 2500);
+      }
+    })();
+  </script>
+</head>
+<body data-page="Services">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Bluener Technologies — home">
+        <svg class="brand-mark" viewBox="0 0 52 52" role="img" aria-label="Bluener BN logo">
+          <path d="M8 38V14c0-3 2-5 5-5h13c8 0 12 4 12 10 0 4-2 7-6 8 5 1 8 4 8 9 0 7-5 11-14 11H13c-3 0-5-3-5-6Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M18 18h8c3 0 5 1 5 4s-2 4-5 4h-8m0 8h10c3 0 5 1 5 4s-2 4-5 4H18" fill="none" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M4 40 42 10" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-type"><strong>BLUENER</strong><small>TECHNOLOGIES</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="services.html" aria-current="page" data-i18n="navServices">Services</a>
+        <a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a>
+        <a href="about.html" data-i18n="navAbout">About Us</a>
+        <a href="team.html" data-i18n="navTeam">Our Team</a>
+        <a href="contact.html" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="langLabel">
+          <button type="button" data-lang-btn="ar" aria-pressed="false">AR</button>
+          <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+        </div>
+        <a class="button button-small" href="contact.html#project-form" data-i18n="navCta">Start a project</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu" data-i18n-aria="menuLabel"><span></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" data-mobile-nav aria-label="Mobile navigation">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="services.html" aria-current="page" data-i18n="navServices">Services</a>
+        <a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a>
+        <a href="about.html" data-i18n="navAbout">About Us</a>
+        <a href="team.html" data-i18n="navTeam">Our Team</a>
+        <a href="contact.html" data-i18n="navContact">Contact</a>
+        <a class="button button-block" href="contact.html#project-form" data-i18n="navCta">Start a project</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumbs">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <span class="sep">/</span>
+          <span data-i18n="navServices">Services</span>
+        </div>
+        <span class="section-kicker" data-i18n="servicesKicker">SERVICES</span>
+        <h1 data-i18n="servicesTitle">What we <span>do.</span></h1>
+        <p class="lead" data-i18n="servicesLead">We begin with three areas our team can deliver to a professional standard right now.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="service-detail reveal" id="web-development">
+          <div class="detail-index">01</div>
+          <div class="detail-body">
+            <h3 data-i18n="sd1Title">Web Development</h3>
+            <p data-i18n="sd1Desc">We design and build company websites.</p>
+            <ul class="detail-list">
+              <li data-i18n="sd1Li1">Multi-page company and product websites</li>
+              <li data-i18n="sd1Li2">Web platforms and admin dashboards</li>
+              <li data-i18n="sd1Li3">Landing pages for campaigns and launches</li>
+              <li data-i18n="sd1Li4">Speed, accessibility and mobile compatibility</li>
+              <li data-i18n="sd1Li5">Clean, documented, handover-ready code</li>
+            </ul>
+          </div>
+          <aside class="detail-aside">
+            <h4 data-i18n="sd1Aside">What you receive</h4>
+            <ul>
+              <li data-i18n="sd1A1">A responsive site tested on phone, tablet and desktop</li>
+              <li data-i18n="sd1A2">Organised source files you own</li>
+              <li data-i18n="sd1A3">A short written guide to editing content</li>
+            </ul>
+          </aside>
+        </article>
+
+        <article class="service-detail reveal" id="ui-ux-design">
+          <div class="detail-index">02</div>
+          <div class="detail-body">
+            <h3 data-i18n="sd2Title">UI/UX Design</h3>
+            <p data-i18n="sd2Desc">We design interfaces and user journeys.</p>
+            <ul class="detail-list">
+              <li data-i18n="sd2Li1">Understanding the audience and their task</li>
+              <li data-i18n="sd2Li2">Content structure and navigation</li>
+              <li data-i18n="sd2Li3">Interface design consistent with the brand</li>
+              <li data-i18n="sd2Li4">Clickable prototypes for review before build</li>
+              <li data-i18n="sd2Li5">Simple guidance for the elements to implement</li>
+            </ul>
+          </div>
+          <aside class="detail-aside">
+            <h4 data-i18n="sd2Aside">What you receive</h4>
+            <ul>
+              <li data-i18n="sd2A1">Design files for the agreed screens</li>
+              <li data-i18n="sd2A2">An interactive prototype to review</li>
+              <li data-i18n="sd2A3">Implementation notes for the development stage</li>
+            </ul>
+          </aside>
+        </article>
+
+        <article class="service-detail reveal" id="ecommerce">
+          <div class="detail-index">03</div>
+          <div class="detail-body">
+            <h3 data-i18n="sd3Title">E-commerce Solutions</h3>
+            <p data-i18n="sd3Desc">We build online stores and the experiences around them.</p>
+            <ul class="detail-list">
+              <li data-i18n="sd3Li1">A complete storefront built around your catalogue</li>
+              <li data-i18n="sd3Li2">Clear product pages with the details customers ask for</li>
+              <li data-i18n="sd3Li3">A short, uncomplicated cart and checkout path</li>
+              <li data-i18n="sd3Li4">Payment options discussed and chosen for your market</li>
+              <li data-i18n="sd3Li5">Order management and a simple admin view</li>
+            </ul>
+          </div>
+          <aside class="detail-aside">
+            <h4 data-i18n="sd3Aside">What you receive</h4>
+            <ul>
+              <li data-i18n="sd3A1">A store you can operate yourself</li>
+              <li data-i18n="sd3A2">Product and order setup</li>
+              <li data-i18n="sd3A3">A walkthrough of day-to-day store management</li>
+            </ul>
+          </aside>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container">
+        <div class="notice reveal">
+          <strong data-i18n="nopeTitle">What we do not offer yet</strong>
+          <p class="mt-40" style="margin-top:12px" data-i18n="nopeText">We would rather say this plainly.</p>
+          <ul class="detail-list" style="margin-top:18px">
+            <li data-i18n="nope1">Native mobile applications</li>
+            <li data-i18n="nope2">Full enterprise management systems (ERP)</li>
+            <li data-i18n="nope3">Artificial intelligence solutions</li>
+            <li data-i18n="nope4">Cybersecurity services</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2 data-i18n="homeCtaBandTitle">Have a project in mind?</h2>
+            <p data-i18n="homeCtaBandText">Tell us what you are trying to build.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="button" href="contact.html#project-form" data-i18n="homeCtaBandBtn">Talk to us</a>
+            <a class="button button-ghost" href="services.html" data-i18n="homeCta2">Explore our services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Bluener Technologies — home">
+            <svg class="brand-mark" viewBox="0 0 52 52" role="img" aria-label="Bluener BN logo">
+          <path d="M8 38V14c0-3 2-5 5-5h13c8 0 12 4 12 10 0 4-2 7-6 8 5 1 8 4 8 9 0 7-5 11-14 11H13c-3 0-5-3-5-6Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M18 18h8c3 0 5 1 5 4s-2 4-5 4h-8m0 8h10c3 0 5 1 5 4s-2 4-5 4H18" fill="none" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M4 40 42 10" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+            <span class="brand-type"><strong>BLUENER</strong><small>TECHNOLOGIES</small></span>
+          </a>
+          <p data-i18n="footerAbout">A technology and software company building websites, digital solutions and user experiences for businesses and individuals.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footerExplore">Explore</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="navHome">Home</a></li>
+            <li><a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a></li>
+            <li><a href="about.html" data-i18n="navAbout">About Us</a></li>
+            <li><a href="team.html" data-i18n="navTeam">Our Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footerServices">Services</h4>
+          <ul>
+            <li><a href="services.html#web-development" data-i18n="svc1Title">Web Development</a></li>
+            <li><a href="services.html#ui-ux-design" data-i18n="svc2Title">UI/UX Design</a></li>
+            <li><a href="services.html#ecommerce" data-i18n="svc3Title">E-commerce Solutions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footerContact">Contact</h4>
+          <ul>
+            <li><a href="mailto:1bluener@gmail.com">1bluener@gmail.com</a></li>
+            <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+            <li data-i18n="footerSocialNote">Official social links to be published.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Bluener Technologies. <span data-i18n="footerRights">All rights reserved.</span></span>
+        <span class="footer-badge" data-i18n="footerNote">Bluener Technologies — Building What Comes Next.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js?v=12"></script>
+  <script src="assets/js/config.js?v=12"></script>
+  <script src="assets/js/main.js?v=12"></script>
+</body>
+</html>

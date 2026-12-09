@@ -1,0 +1,355 @@
+/* ==========================================================================
+   BLUENER TECHNOLOGIES — main.js
+   Language switching (persisted across pages), navigation, and the contact
+   form. Extends the original starter script.
+   ========================================================================== */
+
+(function () {
+  "use strict";
+
+  var LANG_KEY = "bluener-lang";
+  var html = document.documentElement;
+  var lang = html.getAttribute("lang") === "ar" ? "ar" : "en";
+  var pageKey = document.body ? document.body.getAttribute("data-page") : null;
+
+  /* ------------------------------------------------------------ language */
+
+  function t(key) {
+    var table = translations[lang] || translations.en;
+    return table[key] !== undefined ? table[key] : (translations.en[key] || "");
+  }
+
+  function applyLanguage(next, persist) {
+    lang = next === "ar" ? "ar" : "en";
+    html.setAttribute("lang", lang);
+    html.setAttribute("dir", lang === "ar" ? "rtl" : "ltr");
+
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      var value = t(el.getAttribute("data-i18n"));
+      if (value) el.innerHTML = value;
+    });
+    document.querySelectorAll("[data-i18n-ph]").forEach(function (el) {
+      var value = t(el.getAttribute("data-i18n-ph"));
+      if (value) el.setAttribute("placeholder", value);
+    });
+    document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
+      var value = t(el.getAttribute("data-i18n-aria"));
+      if (value) el.setAttribute("aria-label", value);
+    });
+    document.querySelectorAll("[data-i18n-content]").forEach(function (el) {
+      var value = t(el.getAttribute("data-i18n-content"));
+      if (value) el.setAttribute("content", value);
+    });
+
+    if (pageKey) {
+      var titleKey = "title" + pageKey;
+      if (translations[lang][titleKey]) document.title = translations[lang][titleKey];
+      var descKey = "desc" + pageKey;
+      var meta = document.querySelector('meta[name="description"]');
+      if (meta && translations[lang][descKey]) meta.setAttribute("content", translations[lang][descKey]);
+    }
+
+    document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang-btn") === lang));
+    });
+
+    if (persist) {
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+    }
+
+    html.classList.remove("i18n-pending");
+    document.dispatchEvent(new CustomEvent("bluener:lang", { detail: lang }));
+  }
+
+  document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      applyLanguage(btn.getAttribute("data-lang-btn"), true);
+    });
+  });
+
+  /* --------------------------------------------------------- mobile menu */
+
+  var menuToggle = document.querySelector("[data-menu-toggle]");
+  var mobileNav = document.querySelector("[data-mobile-nav]");
+
+  if (menuToggle && mobileNav) {
+    menuToggle.addEventListener("click", function () {
+      var open = mobileNav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        mobileNav.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && mobileNav.classList.contains("open")) {
+        mobileNav.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.focus();
+      }
+    });
+  }
+
+  /* ---------------------------------------------------------------- year */
+
+  document.querySelectorAll("[data-year]").forEach(function (el) {
+    el.textContent = String(new Date().getFullYear());
+  });
+
+  /* -------------------------------------------------------------- reveal */
+
+  var revealItems = document.querySelectorAll(".reveal");
+  if (revealItems.length) {
+    if (!("IntersectionObserver" in window)) {
+      revealItems.forEach(function (el) { el.classList.add("in"); });
+    } else {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+      revealItems.forEach(function (el) { observer.observe(el); });
+    }
+  }
+
+  /* ---------------------------------------------------------------- form */
+
+  var form = document.getElementById("projectForm");
+
+  if (form) {
+    // Keep the hidden field and the config constant in step, so the key lives
+    // in exactly one place: FORM_CONFIG.accessKey in config.js.
+    var keyField = form.querySelector('input[name="access_key"]');
+    if (keyField) keyField.value = FORM_CONFIG.accessKey || "";
+
+    var statusBox = document.getElementById("formStatus");
+    var submitBtn = document.getElementById("formSendBtn") || form.querySelector('button[type="submit"]');
+    var loadedAt = Date.now();
+    var sending = false;
+
+    var setStatus = function (kind, htmlText) {
+      if (!statusBox) return;
+      statusBox.className = "form-status show " + kind;
+      statusBox.innerHTML = htmlText;
+    };
+
+    var clearStatus = function () {
+      if (!statusBox) return;
+      statusBox.className = "form-status";
+      statusBox.innerHTML = "";
+    };
+
+    var fieldWrap = function (input) {
+      return input.closest(".field") || input.parentNode;
+    };
+
+    var setError = function (input, messageKey) {
+      var wrap = fieldWrap(input);
+      wrap.classList.add("invalid");
+      input.setAttribute("aria-invalid", "true");
+      var box = wrap.querySelector(".field-error");
+      if (box) {
+        box.textContent = messageKey ? t(messageKey) : "";
+        box.setAttribute("data-error-key", messageKey || "");
+      }
+    };
+
+    var clearError = function (input) {
+      var wrap = fieldWrap(input);
+      wrap.classList.remove("invalid");
+      input.removeAttribute("aria-invalid");
+      var box = wrap.querySelector(".field-error");
+      if (box) { box.textContent = ""; box.removeAttribute("data-error-key"); }
+    };
+
+    var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
+
+    var validate = function () {
+      var invalid = [];
+      var name = form.elements.name;
+      var email = form.elements.email;
+      var service = form.elements.service;
+      var message = form.elements.message;
+
+      [name, email, service, message].forEach(clearError);
+
+      if (!name.value.trim() || name.value.trim().length < 2) { setError(name, "errName"); invalid.push(name); }
+      if (!EMAIL_RE.test(email.value.trim())) { setError(email, "errEmail"); invalid.push(email); }
+      if (!service.value) { setError(service, "errService"); invalid.push(service); }
+      if (!message.value.trim() || message.value.trim().length < 12) { setError(message, "errMessage"); invalid.push(message); }
+
+      if (invalid.length) {
+        invalid[0].focus();
+        return false;
+      }
+      return true;
+    };
+
+    ["name", "email", "service", "message"].forEach(function (fieldName) {
+      var input = form.elements[fieldName];
+      if (!input) return;
+      input.addEventListener("input", function () { clearError(input); });
+      input.addEventListener("change", function () { clearError(input); });
+    });
+
+    // The send runs from a click on a plain button, not from a native form
+    // submit. Some static hosts attach their own document-level submit handler
+    // that fires before this form's own handler and swallows the message into
+    // the host's inbox instead of emailing it to the company address. With a
+    // type="button" control no submit event is ever raised, so the message can
+    // only go where this script sends it.
+    var handleSend = function (event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      if (sending) return;
+      clearStatus();
+
+      if (!validate()) return;
+
+      // Bot check: the hidden honeypot only a script would fill. There is no
+      // speed test here on purpose: a real visitor who fills the form quickly
+      // (autofill, or someone testing the page) must never be turned away.
+      var honey = form.elements.website;
+      if (honey && honey.value) {
+        setStatus("err", escapeHtml(t("botText")));
+        return;
+      }
+
+      // No access key yet: say so plainly. Never a success message.
+      if (!FORM_CONFIG.accessKey) {
+        setStatus("err", escapeHtml(t("inactiveTitle")) + " " + escapeHtml(t("inactiveText")) + " " + mailtoLink());
+        return;
+      }
+
+      var email = form.elements.email.value.trim();
+      var payload = {
+        access_key: FORM_CONFIG.accessKey,
+        subject: FORM_CONFIG.subject,
+        from_name: FORM_CONFIG.fromName,
+        replyto: email,
+        name: form.elements.name.value.trim(),
+        email: email,
+        company: form.elements.company ? form.elements.company.value.trim() : "",
+        service: form.elements.service.value,
+        message: form.elements.message.value.trim(),
+        botcheck: honey && honey.value ? honey.value : "",
+        page: location.href
+      };
+
+      sending = true;
+      submitBtn.classList.add("is-loading");
+      submitBtn.disabled = true;
+      submitBtn.setAttribute("aria-busy", "true");
+      var idleLabel = submitBtn.innerHTML;
+      submitBtn.innerHTML = escapeHtml(t("formSending"));
+
+      fetch(FORM_CONFIG.endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (response) {
+          return response.json().catch(function () { return {}; }).then(function (data) {
+            // Web3Forms answers {"success": true} only when it accepted the message.
+            if (!response.ok || data.success !== true) {
+              throw new Error((data && data.message) || ("HTTP " + response.status));
+            }
+            return data;
+          });
+        })
+        .then(function () {
+          form.reset();
+          setStatus("ok", "<strong>" + escapeHtml(t("okTitle")) + "</strong><br>" + escapeHtml(t("okText")));
+          if (statusBox) statusBox.scrollIntoView({ block: "center", behavior: "smooth" });
+        })
+        .catch(function (error) {
+          setStatus("err", "<strong>" + escapeHtml(t("errTitle")) + "</strong><br>" + escapeHtml(t("errText")) + " " + mailtoLink());
+          if (window.console && console.warn) console.warn("Bluener form:", error && error.message);
+        })
+        .then(function () {
+          sending = false;
+          submitBtn.classList.remove("is-loading");
+          submitBtn.disabled = false;
+          submitBtn.removeAttribute("aria-busy");
+          submitBtn.innerHTML = idleLabel || escapeHtml(t("formSubmit"));
+        });
+    };
+
+    if (submitBtn) submitBtn.addEventListener("click", handleSend);
+
+    // Enter inside a field still sends, but never through a native submit.
+    form.addEventListener("keydown", function (event) {
+      if (event.key !== "Enter" || event.target.tagName === "TEXTAREA") return;
+      event.preventDefault();
+      handleSend(event);
+    });
+
+    // Belt and braces: if a submit event is raised by anything else, keep it
+    // here and send it ourselves.
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      handleSend(event);
+    });
+    window.addEventListener("submit", function (event) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+    }, true);
+
+    // Keep the submit label and any visible error text in the current language.
+    document.addEventListener("bluener:lang", function () {
+      if (!sending && submitBtn && !submitBtn.classList.contains("is-loading")) {
+        submitBtn.innerHTML = escapeHtml(t("formSubmit"));
+      }
+      document.querySelectorAll(".field-error").forEach(function (box) {
+        var key = box.getAttribute("data-error-key");
+        if (key) box.textContent = t(key);
+      });
+    });
+  }
+
+  function mailtoLink() {
+    var address = FORM_CONFIG.email || "1bluener@gmail.com";
+    return '<a href="mailto:' + address + '">' + escapeHtml(address) + "</a>";
+  }
+
+  function escapeHtml(value) {
+    return String(value == null ? "" : value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  /* --------------------------------------------------- anchor landing */
+
+  // A CTA like contact.html#project-form should put the form itself under the
+  // reader's eyes, not the top of the page. Browsers jump to the hash before
+  // fonts and images settle, which can leave the target halfway down; land on
+  // it again once everything has loaded.
+  if (location.hash && location.hash.length > 1) {
+    var anchorTarget = null;
+    try { anchorTarget = document.querySelector(location.hash); } catch (e) { anchorTarget = null; }
+    if (anchorTarget) {
+      var landOnTarget = function () {
+        anchorTarget.scrollIntoView({ block: "start" });
+      };
+      if (document.readyState === "complete") {
+        setTimeout(landOnTarget, 60);
+      } else {
+        window.addEventListener("load", function () { setTimeout(landOnTarget, 60); });
+      }
+    }
+  }
+
+  /* -------------------------------------------------------------- start */
+
+  applyLanguage(lang, false);
+})();
