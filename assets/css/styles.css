@@ -1002,3 +1002,22 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
   .wa-float { width: 52px; height: 52px; inset-inline-end: 14px; inset-block-end: 14px; }
   .wa-float .wa-icon { width: 25px; height: 25px; }
 }
+
+/* ------------------------------------------------ maintenance note (home) */
+
+.services-note {
+  margin-top: 30px;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.7;
+  max-width: 640px;
+}
+.services-note::before {
+  content: "";
+  display: inline-block;
+  width: 26px;
+  height: 2px;
+  background: var(--cyan);
+  vertical-align: middle;
+  margin-inline-end: 12px;
+}
