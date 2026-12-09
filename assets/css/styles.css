@@ -622,6 +622,7 @@ html[lang="ar"] .hero-lead { font-size: 17.5px; }
 /* ------------------------------------------------------------------ team */
 
 .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.team-grid--single { grid-template-columns: minmax(0, 470px); }
 .role-card {
   border: 1px solid var(--line);
   border-radius: var(--radius);
