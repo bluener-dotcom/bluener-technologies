@@ -24,7 +24,6 @@ const translations = {
     footerContact: "Contact",
     footerRights: "All rights reserved.",
     footerNote: "Bluener Technologies — Building What Comes Next.",
-    footerSocialNote: "Official social links to be published.",
 
     /* --------------------------------------------------------------- home */
     homeEyebrow: "Technology and software company",
@@ -222,9 +221,6 @@ const translations = {
 
     infoEmailLabel: "EMAIL",
     infoEmailNote: "This is the company inbox. Project enquiries sent through the form below arrive here.",
-    infoSocialLabel: "SOCIAL",
-    infoSocialValue: "Official accounts not published yet",
-    infoSocialNote: "We will list only verified company accounts here. Links are added once each account is created.",
     infoWhereLabel: "WHERE WE WORK",
     infoWhereValue: "Cairo, Egypt — working with clients remotely",
     infoWhereNote: "Meetings by arrangement.",
@@ -292,7 +288,6 @@ const translations = {
     footerContact: "تواصل",
     footerRights: "جميع الحقوق محفوظة.",
     footerNote: "Bluener Technologies — نبني ما هو قادم.",
-    footerSocialNote: "روابط الحسابات الرسمية ستُنشر هنا.",
 
     /* --------------------------------------------------------------- home */
     homeEyebrow: "شركة تقنية وبرمجيات",
@@ -490,9 +485,6 @@ const translations = {
 
     infoEmailLabel: "البريد الإلكتروني",
     infoEmailNote: "هذا بريد الشركة. طلبات المشاريع المرسلة من النموذج أدناه تصل إليه.",
-    infoSocialLabel: "الحسابات الرسمية",
-    infoSocialValue: "لم تُنشر الحسابات الرسمية بعد",
-    infoSocialNote: "سنضع هنا الحسابات الرسمية الموثقة فقط، وتُضاف الروابط بعد إنشاء كل حساب.",
     infoWhereLabel: "مكان العمل",
     infoWhereValue: "القاهرة، مصر — مع عملاء عن بُعد",
     infoWhereNote: "الاجتماعات بترتيب مسبق.",
