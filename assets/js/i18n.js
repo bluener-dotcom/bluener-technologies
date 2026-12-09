@@ -137,34 +137,23 @@ const translations = {
     /* ---------------------------------------------------------- portfolio */
     portfolioKicker: "PORTFOLIO",
     portfolioTitle: "Our <span>work.</span>",
-    portfolioLead: "We publish only work we actually did, and we label concept projects as concept projects. Nothing here is a client we did not have.",
+    portfolioLead: "We publish only work we actually did.",
 
-    portfolioNoteTitle: "This gallery is still being filled",
-    portfolioNoteText: "Bluener is at the start of its work. Real projects will appear here as they are completed and approved for publication — with the screens, the technology used and the team's role in each one.",
-
-    eduTag: "TEAM CONCEPT / EDUCATION",
+    eduTag: "EDUCATION PLATFORM",
     eduTitle: "EduPath Academy",
-    eduText: "A multi-page academy website concept built by our team to explore course discovery, course detail pages and a responsive learning brand experience.",
+    eduText: "An online academy site with a course catalogue, a page for every course and an enquiry form, built across five pages.",
     eduMetaTech: "HTML · CSS · JavaScript",
     eduMetaRole: "Design and front-end build by the Bluener team",
-    eduDisclaimer: "Internal concept project — not commissioned by a client.",
+    eduBuildTitle: "What we built",
+    eduDetail: "EduPath Academy is an online learning academy offering courses in English, programming, graphic design and professional skills. The site takes a visitor from the first screen to a course they can read in full: the home page introduces the academy, the catalogue lists every course with its price, level and duration, and each course opens on its own page with the complete outline before the visitor is invited to get in touch.",
+    eduBuild1: "Five pages — Home, Courses, Course Details, About Us and Contact — sharing one header, footer and navigation that works on phone and desktop.",
+    eduBuild2: "A catalogue of eight courses, filterable by subject (English, programming, design, professional skills), with a live search box and a result count.",
+    eduBuild3: "A detail page for each course: price, level, duration, lesson count, instructor, learning outcomes, requirements and the full module-by-module curriculum.",
+    eduBuild4: "An enrolment prompt and an enquiry form with field-level validation and a clear confirmation state, plus a mobile menu and scroll-reveal motion throughout.",
+    eduTechTitle: "Built with",
+    eduTech: "Hand-written HTML, CSS and JavaScript — no framework and no page builder. The course content lives in one data file, so the catalogue and the detail pages stay in step, and the layout is responsive on phone and desktop.",
 
-    slotBadge: "RESERVED",
-    slot1Title: "Project slot 01",
-    slot2Title: "Project slot 02",
-    slot3Title: "Project slot 03",
-    slotText: "Reserved for a completed project: screenshots, the problem, what we built, the technology used and the team's role.",
-    slotCat: "Category",
-    slotCatValue: "To be added",
-    slotTech: "Technology",
-    slotTechValue: "To be added",
-    slotRole: "Team role",
-    slotRoleValue: "To be added",
-
-    portfolioNextTitle: "What appears here next",
-    portfolioNextText: "When a project is finished and the client agrees to it being shown, this page gets the real screenshots, the brief we worked from, the technology stack and a short account of what the team did.",
-
-    /* -------------------------------------------------------------- about */
+/* -------------------------------------------------------------- about */
     aboutKicker: "ABOUT US",
     aboutTitle: "Technology should make things <span>clearer.</span>",
     aboutLead: "Bluener Technologies is a technology and software company. We build websites, digital solutions and user experiences for businesses and individuals in Egypt and beyond.",
@@ -203,6 +192,7 @@ const translations = {
     teamNoteText: "Each member will publish their name, a short bio and the details they agree to make public. Until then, this page shows the roles and what each role is responsible for — we do not publish names, photos or credentials that have not been confirmed.",
     teamStatus: "PROFILES IN PROGRESS",
 
+    role1Name: "Salah Syed",
     role1Title: "Founder / Project Manager",
     role1Desc: "Runs the company and the client relationship: sets the scope, keeps the schedule honest and makes the decisions that need one owner.",
     role1Skills: "Client communication · Scoping · Planning",
@@ -415,34 +405,23 @@ const translations = {
     /* ---------------------------------------------------------- portfolio */
     portfolioKicker: "الأعمال",
     portfolioTitle: "<span>أعمالنا.</span>",
-    portfolioLead: "ننشر فقط ما نفّذناه فعلًا، ونوضّح المشاريع التجريبية كما هي. لا يوجد هنا عميل لم نتعامل معه.",
+    portfolioLead: "ننشر فقط ما نفّذناه فعلًا.",
 
-    portfolioNoteTitle: "المعرض لا يزال قيد التكوين",
-    portfolioNoteText: "Bluener في بداية طريقها. ستظهر المشاريع الحقيقية هنا فور إنجازها والموافقة على نشرها، مع الصور والتقنيات المستخدمة ودور الفريق في كل مشروع.",
-
-    eduTag: "مشروع تجريبي للفريق / تعليم",
+    eduTag: "منصة تعليمية",
     eduTitle: "أكاديمية EduPath",
-    eduText: "تصوّر لموقع أكاديمية متعدد الصفحات نفذه فريقنا لاستكشاف عرض الدورات وصفحات التفاصيل وتجربة تعليمية متجاوبة.",
+    eduText: "موقع أكاديمية تعليمية عبر الإنترنت، من خمس صفحات، يضم كتالوج الدورات وصفحة مستقلة لكل دورة ونموذج تواصل.",
     eduMetaTech: "HTML · CSS · JavaScript",
     eduMetaRole: "تصميم وتنفيذ الواجهة بواسطة فريق Bluener",
-    eduDisclaimer: "مشروع تجريبي داخلي — لم يُنفّذ بتكليف من عميل.",
+    eduBuildTitle: "ما نفّذناه",
+    eduDetail: "أكاديمية EduPath منصة تعليمية عبر الإنترنت تقدّم دورات في اللغة الإنجليزية والبرمجة والتصميم الجرافيكي والمهارات المهنية. يأخذ الموقع الزائر من الشاشة الأولى إلى الدورة التي يستطيع قراءتها كاملة: تعرّف الصفحة الرئيسية بالأكاديمية، ويعرض الكتالوج كل دورة بسعرها ومستواها ومدتها، وتُفتح كل دورة في صفحة خاصة بها تتضمن المنهج كاملًا قبل أن يُدعى الزائر إلى التواصل.",
+    eduBuild1: "خمس صفحات — الرئيسية، والدورات، وتفاصيل الدورة، ومن نحن، والتواصل — بترويسة وتذييل وقائمة تنقل واحدة تعمل على الهاتف والحاسوب.",
+    eduBuild2: "كتالوج يضم ثماني دورات، مع تصفية حسب المجال (الإنجليزية، البرمجة، التصميم، المهارات المهنية)، وحقل بحث فوري، وعدّاد للنتائج.",
+    eduBuild3: "صفحة تفاصيل لكل دورة: السعر والمستوى والمدة وعدد الدروس والمدرّب ومخرجات التعلّم والمتطلبات والمنهج كاملًا وحدة بوحدة.",
+    eduBuild4: "دعوة للتسجيل ونموذج تواصل بتحقق من الحقول ورسالة تأكيد واضحة، مع قائمة تنقل للهاتف وحركة ظهور تدريجي للعناصر.",
+    eduTechTitle: "التقنيات المستخدمة",
+    eduTech: "HTML وCSS وJavaScript مكتوبة يدويًا، دون إطار عمل أو منشئ صفحات. محتوى الدورات محفوظ في ملف بيانات واحد ليبقى الكتالوج وصفحات التفاصيل متوافقين، والتخطيط متجاوب على الهاتف والحاسوب.",
 
-    slotBadge: "محجوز",
-    slot1Title: "مساحة مشروع ٠١",
-    slot2Title: "مساحة مشروع ٠٢",
-    slot3Title: "مساحة مشروع ٠٣",
-    slotText: "محجوزة لمشروع منجز: صور الشاشات، والمشكلة، وما بنيناه، والتقنيات المستخدمة، ودور الفريق.",
-    slotCat: "التصنيف",
-    slotCatValue: "يُضاف لاحقًا",
-    slotTech: "التقنيات",
-    slotTechValue: "تُضاف لاحقًا",
-    slotRole: "دور الفريق",
-    slotRoleValue: "يُضاف لاحقًا",
-
-    portfolioNextTitle: "ما سيظهر هنا لاحقًا",
-    portfolioNextText: "عند اكتمال مشروع وموافقة العميل على عرضه، ستُضاف إلى هذه الصفحة صور حقيقية، والموجز الذي عملنا عليه، والتقنيات المستخدمة، ووصف مختصر لما نفذه الفريق.",
-
-    /* -------------------------------------------------------------- about */
+/* -------------------------------------------------------------- about */
     aboutKicker: "من نحن",
     aboutTitle: "التقنية يجب أن تجعل الأمور <span>أوضح.</span>",
     aboutLead: "Bluener Technologies شركة تقنية وبرمجيات. نطوّر مواقع الويب والحلول الرقمية وتجارب المستخدم للشركات والأفراد في مصر وخارجها.",
@@ -481,7 +460,8 @@ const translations = {
     teamNoteText: "سينشر كل عضو اسمه ونبذة مختصرة والمعلومات التي يوافق على إظهارها. حتى ذلك الحين تعرض هذه الصفحة الأدوار ومسؤولياتها، ولا ننشر أسماء أو صورًا أو مؤهلات لم يتم تأكيدها.",
     teamStatus: "الملفات قيد الإعداد",
 
-    role1Title: "المؤسس / مدير المشروعات",
+    role1Name: "صلاح سيد",
+    role1Title: "مدير الشركة",
     role1Desc: "يدير الشركة وعلاقة العميل: يحدد النطاق، ويحافظ على جدول زمني واقعي، ويتخذ القرارات التي تحتاج مسؤولًا واحدًا.",
     role1Skills: "التواصل مع العملاء · تحديد النطاق · التخطيط",
     role2Title: "مطوّر",

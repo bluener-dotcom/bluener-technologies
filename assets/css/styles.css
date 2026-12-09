@@ -947,3 +947,15 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* founder card + portfolio project detail */
+.role-card--founder { border-color: rgba(34, 211, 238, .34); }
+.role-title { color: #7f95ae; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; margin-top: 6px; }
+.project-role { font-size: 11.5px; color: #7e94ae; border-top: 1px solid var(--line); padding-top: 15px; margin-top: 20px; }
+.project-detail { margin-top: 44px; max-width: 780px; }
+.project-detail h2 { font-size: 24px; margin-bottom: 14px; }
+.project-detail h3 { font-size: 16px; margin: 28px 0 10px; color: #dbe6f3; }
+.project-detail p { color: var(--muted); font-size: 14.5px; line-height: 1.85; }
+.project-list { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.project-list li { position: relative; padding-inline-start: 22px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.project-list li::before { content: ""; position: absolute; inset-inline-start: 0; top: 10px; width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); }
