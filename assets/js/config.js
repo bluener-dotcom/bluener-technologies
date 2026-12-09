@@ -30,6 +30,33 @@
    Get a new key for the new address and replace it below.
    ========================================================================== */
 
+/* ==========================================================================
+   PORTFOLIO PROJECTS — used by the "request a similar project" button.
+
+   Each portfolio project links to the contact page as
+       contact.html?project=<slug>#project-form
+   and the contact form opens with the message already written, naming the
+   project the visitor came from.
+
+   ADDING A PROJECT IS ONE ENTRY HERE. Give it a slug, the project name and
+   the opening sentence in both languages, then point the project's button at
+   ?project=<slug>. Nothing else needs to change.
+   ========================================================================== */
+
+const PROJECT_CONFIG = {
+  param: "project",
+
+  projects: {
+    edupath: {
+      name: { en: "EduPath Academy", ar: "أكاديمية EduPath" },
+      message: {
+        en: "Hello, I would like a project similar to EduPath Academy. Here is what I have in mind: ",
+        ar: "مرحبًا، أرغب في مشروع مشابه لمشروع أكاديمية EduPath. وهذا ما أفكر فيه: "
+      }
+    }
+  }
+};
+
 const FORM_CONFIG = {
   // >>> PASTE THE WEB3FORMS ACCESS KEY BETWEEN THESE QUOTES <<<
   accessKey: "a0329acf-0755-406d-bc6b-82fd81d1d804",

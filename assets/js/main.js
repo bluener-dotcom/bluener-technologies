@@ -328,6 +328,60 @@
       .replace(/"/g, "&quot;");
   }
 
+  /* ------------------------------------------- similar-project prefill */
+
+  // contact.html?project=<slug> arrives with the message already written and a
+  // line naming the project. The project list lives in config.js, so a new
+  // portfolio project needs one entry there and one link on its card.
+  var contextBox = document.getElementById("formContext");
+  var contextText = document.getElementById("formContextText");
+  var contextClear = document.getElementById("formContextClear");
+  var messageField = form ? form.elements.message : null;
+
+  if (contextBox && contextText && contextClear && messageField &&
+      typeof PROJECT_CONFIG !== "undefined" && PROJECT_CONFIG && PROJECT_CONFIG.projects) {
+    var paramName = PROJECT_CONFIG.param || "project";
+    var projectSlug = null;
+    try {
+      projectSlug = new URLSearchParams(location.search).get(paramName);
+    } catch (e) {
+      projectSlug = null;
+    }
+    var project = projectSlug ? PROJECT_CONFIG.projects[projectSlug] : null;
+
+    if (project) {
+      var projectEdited = false;
+
+      var paintProject = function () {
+        var name = (project.name && (project.name[lang] || project.name.en)) || "";
+        var sentence = (project.message && (project.message[lang] || project.message.en)) || "";
+        contextText.textContent = t("similarNote").replace("{name}", name);
+        if (!projectEdited) messageField.value = sentence;
+        contextBox.hidden = false;
+      };
+
+      paintProject();
+
+      messageField.addEventListener("input", function () { projectEdited = true; });
+
+      document.addEventListener("bluener:lang", function () {
+        if (!contextBox.hidden) paintProject();
+      });
+
+      contextClear.addEventListener("click", function () {
+        messageField.value = "";
+        projectEdited = false;
+        contextBox.hidden = true;
+        try {
+          var url = new URL(location.href);
+          url.searchParams.delete(paramName);
+          history.replaceState(null, "", url.pathname + url.search + url.hash);
+        } catch (e) {}
+        messageField.focus();
+      });
+    }
+  }
+
   /* --------------------------------------------------- anchor landing */
 
   // A CTA like contact.html#project-form should put the form itself under the
