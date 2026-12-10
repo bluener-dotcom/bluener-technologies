@@ -161,6 +161,8 @@ const translations = {
     termDef2: "A bug fix is correcting an agreed function that does not work as described.",
     termDef3: "A new feature, or a change of scope, is quoted separately.",
     term3: "Full ownership transfers to you once the final payment is made.",
+    termSvcs: "The payment gateway, hosting, the domain and the business email are arranged and paid by you directly, with no commission from us, and each one is optional: without a payment gateway the store runs on cash on delivery.",
+    termFee: "The only recurring fee you pay Bluener is maintenance, and it is optional.",
 
     /* ------------------------------------------------------------- pricing */
     priceKicker: "PRICING",
@@ -622,6 +624,8 @@ const translations = {
     termDef2: "إصلاح العطل هو تصحيح وظيفة متفق عليها لا تعمل كما هو موصوف.",
     termDef3: "أي ميزة جديدة، أو تغيير في نطاق العمل، يُحسب في عرض منفصل.",
     term3: "تنتقل الملكية الكاملة إليك بعد سداد الدفعة الأخيرة.",
+    termSvcs: "بوابة الدفع والاستضافة والدومين والبريد الإلكتروني للشركة تتعاقد عليها وتدفعها أنت مباشرة، وبدون أي عمولة لنا، وكل واحد منها اختياري: وبدون بوابة دفع يعمل المتجر بالدفع عند الاستلام.",
+    termFee: "الرسم المتكرر الوحيد الذي تدفعه لبلونر هو الصيانة، وهي اختيارية.",
 
     /* --------------------------------------------------------------- الأسعار */
     priceKicker: "الأسعار",
