@@ -117,25 +117,30 @@
       if (localStorage.getItem(HINT_KEY) === "1") return;
     } catch (e) {}
 
+    // The only people who see this bar are the ones whose browser asks for
+    // Arabic, so it speaks Arabic. The English strings stay in the dictionary
+    // in case the condition is ever widened.
+    var hint = translations.ar || {};
     var bar = document.createElement("div");
     bar.className = "lang-hint";
+    bar.setAttribute("lang", "ar");
+    bar.setAttribute("dir", "rtl");
     bar.setAttribute("role", "region");
-    bar.setAttribute("aria-label", "Language suggestion");
+    bar.setAttribute("aria-label", hint.langHintRegion || "اقتراح اللغة");
 
     var text = document.createElement("p");
-    text.textContent = "This page is also available in Arabic.";
+    text.textContent = hint.langHint || "هذه الصفحة متاحة بالعربية أيضًا.";
 
     var go = document.createElement("button");
     go.type = "button";
     go.className = "lang-hint-go";
-    go.lang = "ar";
     go.textContent = "العربية";
-    go.setAttribute("aria-label", "View this page in Arabic");
+    go.setAttribute("aria-label", hint.langHintGo || "عرض هذه الصفحة بالعربية");
 
     var close = document.createElement("button");
     close.type = "button";
     close.className = "lang-hint-close";
-    close.setAttribute("aria-label", "Dismiss");
+    close.setAttribute("aria-label", hint.langHintClose || "إغلاق");
     close.innerHTML = "&#215;";
 
     go.addEventListener("click", function () {
