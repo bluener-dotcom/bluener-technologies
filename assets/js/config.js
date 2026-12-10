@@ -54,22 +54,24 @@ const PROJECT_CONFIG = {
       message: {
         en: "Hello, I would like a project similar to EduPath Academy. Here is what I have in mind: ",
         ar: "مرحبًا، أرغب في مشروع مشابه لمشروع أكاديمية EduPath. وهذا ما أفكر فيه: "
-      },
-      "nool-store": {
-        name: { en: "Nool Store", ar: "متجر نُول" },
-        service: "E-commerce Solutions",
-        message: {
-          en: "Hello, I would like a project similar to the Nool Store demo. Here is what I have in mind: ",
-          ar: "مرحبًا، أرغب في مشروع مشابه لنموذج متجر نُول. وهذا ما أفكر فيه: "
-        }
-      },
-      "nool-admin": {
-        name: { en: "the Nool admin dashboard", ar: "لوحة تحكم نُول" },
-        service: "Web Development",
-        message: {
-          en: "Hello, I would like a project similar to the Nool admin dashboard demo. Here is what I have in mind: ",
-          ar: "مرحبًا، أرغب في مشروع مشابه لنموذج لوحة تحكم نُول. وهذا ما أفكر فيه: "
-        }
+      }
+    },
+    "nool-store": {
+      name: { en: "Nool Store", ar: "متجر نُول" },
+      // Must match the value of an <option> in the contact form's service list.
+      service: "E-commerce Solutions",
+      message: {
+        en: "Hello, I would like a project similar to the Nool Store demo. Here is what I have in mind: ",
+        ar: "مرحبًا، أرغب في مشروع مشابه لنموذج متجر نُول. وهذا ما أفكر فيه: "
+      }
+    },
+    "nool-admin": {
+      name: { en: "the Nool admin dashboard", ar: "لوحة تحكم نُول" },
+      // Must match the value of an <option> in the contact form's service list.
+      service: "Web Development",
+      message: {
+        en: "Hello, I would like a project similar to the Nool admin dashboard demo. Here is what I have in mind: ",
+        ar: "مرحبًا، أرغب في مشروع مشابه لنموذج لوحة تحكم نُول. وهذا ما أفكر فيه: "
       }
     }
   }
