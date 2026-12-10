@@ -1018,7 +1018,9 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
 @media (prefers-reduced-motion: no-preference) {
   .hero-grid-drift { animation: heroGridDrift 90s linear infinite alternate; }
   .globe-glow { animation: heroGlowDrift 96s ease-in-out infinite alternate; }
-  .globe-grid { animation: heroGlobeTurn 240s linear infinite; }
+  .globe-grid { animation: heroGlobeTurn 36s linear infinite; }
+  .orbit { animation: heroOrbitA 30s linear infinite; }
+  .orbit-two { animation: heroOrbitB 42s linear infinite; }
 }
 
 @keyframes heroGridDrift {
@@ -1034,6 +1036,21 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
 @keyframes heroGlobeTurn {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
+}
+
+/* The two orbit rings turn in opposite directions at different speeds, so
+   they never lock in step and the globe reads as orbiting rather than
+   spinning in place. Transform only, and they hold their static tilt under
+   prefers-reduced-motion. */
+
+@keyframes heroOrbitA {
+  from { transform: rotate(-25deg); }
+  to { transform: rotate(335deg); }
+}
+
+@keyframes heroOrbitB {
+  from { transform: rotate(42deg); }
+  to { transform: rotate(-318deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
