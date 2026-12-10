@@ -866,6 +866,7 @@ html { overflow-x: clip; }
 }
 .notice strong { color: #fff; }
 .notice.muted { border-color: var(--line); border-inline-start-color: #6f88a6; background: rgba(148, 180, 220, .05); }
+.notice.muted .detail-list li::before { background: #6f88a6; }
 
 /* ---------------------------------------------------------------- footer */
 
