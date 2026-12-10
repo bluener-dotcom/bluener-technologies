@@ -40,11 +40,8 @@
       var l = "ar";
       try {
         var fromUrl = new URLSearchParams(location.search).get("lang");
-        if (fromUrl === "ar" || fromUrl === "en") {
-          l = fromUrl;
-          try { localStorage.setItem("bluener-lang", l); } catch (e2) {}
-        }
-      } catch (e3) {}
+        if (fromUrl === "ar" || fromUrl === "en") l = fromUrl;
+      } catch (e) {}
       var h = document.documentElement;
       h.setAttribute("lang", l);
       h.setAttribute("dir", l === "ar" ? "rtl" : "ltr");

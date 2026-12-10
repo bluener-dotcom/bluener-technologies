@@ -51,11 +51,8 @@ const AR_HEAD_SCRIPT = `  <script>
       var l = "ar";
       try {
         var fromUrl = new URLSearchParams(location.search).get("lang");
-        if (fromUrl === "ar" || fromUrl === "en") {
-          l = fromUrl;
-          try { localStorage.setItem("bluener-lang", l); } catch (e2) {}
-        }
-      } catch (e3) {}
+        if (fromUrl === "ar" || fromUrl === "en") l = fromUrl;
+      } catch (e) {}
       var h = document.documentElement;
       h.setAttribute("lang", l);
       h.setAttribute("dir", l === "ar" ? "rtl" : "ltr");
@@ -242,7 +239,7 @@ function buildArabic(page, dict) {
   html = html.replace(/(href|src|poster)="assets\//g, '$1="../assets/');
 
   /* the head script decides the language from the path */
-  html = html.replace(/  <script>\n    \(function \(\) \{\n      var l = "ar";[\s\S]*?<\/script>/, AR_HEAD_SCRIPT);
+  html = html.replace(/  <script>\n    \(function \(\) \{[\s\S]*?var l = "(?:en|ar)";[\s\S]*?<\/script>/, AR_HEAD_SCRIPT);
 
   write(page.arFile, html);
 }

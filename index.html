@@ -37,15 +37,15 @@
   <noscript><style>.reveal{opacity:1;transform:none;}</style></noscript>
   <script>
     (function () {
-      var l = "ar";
-      try { l = localStorage.getItem("bluener-lang") || "ar"; } catch (e) {}
+      /* The address decides the language: an English page opens in English, an
+         Arabic page under /ar/ opens in Arabic. Nothing is stored in the
+         browser. ?lang=ar or ?lang=en still wins for that one page load, so
+         links already out there keep working. */
+      var l = "en";
       try {
         var fromUrl = new URLSearchParams(location.search).get("lang");
-        if (fromUrl === "ar" || fromUrl === "en") {
-          l = fromUrl;
-          try { localStorage.setItem("bluener-lang", l); } catch (e2) {}
-        }
-      } catch (e3) {}
+        if (fromUrl === "ar" || fromUrl === "en") l = fromUrl;
+      } catch (e) {}
       var h = document.documentElement;
       h.setAttribute("lang", l);
       h.setAttribute("dir", l === "ar" ? "rtl" : "ltr");

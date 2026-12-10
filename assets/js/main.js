@@ -7,7 +7,6 @@
 (function () {
   "use strict";
 
-  var LANG_KEY = "bluener-lang";
   var html = document.documentElement;
   var lang = html.getAttribute("lang") === "ar" ? "ar" : "en";
   var pageKey = document.body ? document.body.getAttribute("data-page") : null;
@@ -19,7 +18,7 @@
     return table[key] !== undefined ? table[key] : (translations.en[key] || "");
   }
 
-  function applyLanguage(next, persist) {
+  function applyLanguage(next) {
     lang = next === "ar" ? "ar" : "en";
     html.setAttribute("lang", lang);
     html.setAttribute("dir", lang === "ar" ? "rtl" : "ltr");
@@ -53,10 +52,6 @@
       btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang-btn") === lang));
     });
 
-    if (persist) {
-      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
-    }
-
     html.classList.remove("i18n-pending");
     document.dispatchEvent(new CustomEvent("bluener:lang", { detail: lang }));
   }
@@ -86,11 +81,10 @@
       var target = btn.getAttribute("data-lang-btn");
       var href = target === lang ? null : counterpartHref(target);
       if (href) {
-        try { localStorage.setItem(LANG_KEY, target); } catch (e) {}
         location.href = href;
         return;
       }
-      applyLanguage(target, true);
+      applyLanguage(target);
     });
   });
 
@@ -532,5 +526,5 @@
 
   /* -------------------------------------------------------------- start */
 
-  applyLanguage(lang, false);
+  applyLanguage(lang);
 })();

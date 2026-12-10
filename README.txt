@@ -1,9 +1,10 @@
 BLUENER TECHNOLOGIES — WEBSITE FILES
 ====================================
 
-Five pages, full Arabic and English (Arabic is the default), built to work on
-desktop and phone. No build tools and no framework: plain HTML, CSS and
-JavaScript. Upload the whole folder to any static host and it runs.
+Five pages, each in English and Arabic, built to work on desktop and phone.
+The language follows the address: the plain URLs are English and the same
+pages under ar/ are Arabic. No build tools and no framework: plain HTML, CSS
+and JavaScript. Upload the whole folder to any static host and it runs.
 
 FILES
 -----
