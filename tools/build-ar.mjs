@@ -190,6 +190,18 @@ function patchEnglish(page) {
   write(page.file, html);
 }
 
+/* The English pages carry a shorter, older copy in their static text, while
+   the dictionary is what a browser actually shows. This writes the dictionary
+   into the English pages too, so the served HTML says what the rendered page
+   says, with or without JavaScript. */
+function applyEnglishStatic(page, dict) {
+  let html = read(page.file);
+  html = replaceI18nText(html, dict, page.file);
+  html = replaceI18nAttribute(html, "data-i18n-ph", "placeholder", dict, page.file);
+  html = replaceI18nAttribute(html, "data-i18n-aria", "aria-label", dict, page.file);
+  write(page.file, html);
+}
+
 /* -------------------------------------------------------- Arabic pages */
 
 function buildArabic(page, dict) {
@@ -243,6 +255,7 @@ const dict = translations.ar;
 
 for (const page of PAGES) {
   patchEnglish(page);
+  applyEnglishStatic(page, translations.en);
 }
 
 /* second pass: the Arabic pages are built from the patched English pages, and
@@ -263,5 +276,5 @@ if (log.length) {
   console.error("Warnings:\n  " + log.join("\n  "));
   process.exitCode = 1;
 } else {
-  console.log(`Built ${PAGES.length} Arabic pages and refreshed hreflang on both sides.`);
+  console.log(`Synced the English text on ${PAGES.length} pages, built ${PAGES.length} Arabic pages, refreshed hreflang on both sides.`);
 }

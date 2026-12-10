@@ -34,14 +34,15 @@ EDITING
 After changing styles.css, i18n.js or main.js, raise the ?v= number on that
 file in the five pages so returning visitors get the new version.
 
-The Arabic pages under ar/ are generated, not hand-edited. After changing any
-copy in i18n.js, or editing an English page, run this from the folder above:
+The pages are generated from i18n.js, not hand-edited. After changing any copy
+in i18n.js, run this from the folder above:
 
     node tools/build-ar.mjs
 
-It rewrites ar/*.html with the Arabic text already in the HTML (so a crawler
-that does not run JavaScript still reads Arabic), and refreshes the hreflang
-links that tie each English page to its Arabic counterpart. It needs Node.js,
+It writes the English text into the five English pages as well, so the HTML a
+crawler reads is the same copy a browser shows, then rewrites ar/*.html with the
+Arabic text already in the HTML, and refreshes the hreflang links that tie each
+English page to its Arabic counterpart. Running it twice changes nothing. It needs Node.js,
 which is only used on your own machine: the published site has no build step.
 
 Each page names its counterpart in the other language on the <html> tag
