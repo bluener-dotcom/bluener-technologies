@@ -76,9 +76,17 @@
     return href + hash;
   }
 
+  // Set when the visitor presses EN. It is a session flag, not a stored
+  // preference: it only keeps the Arabic suggestion bar out of the way for
+  // someone who chose English on purpose, and it never decides a language.
+  var CHOSE_EN_KEY = "bluener-chose-en";
+
   document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var target = btn.getAttribute("data-lang-btn");
+      if (target === "en") {
+        try { sessionStorage.setItem(CHOSE_EN_KEY, "1"); } catch (e) {}
+      }
       var href = target === lang ? null : counterpartHref(target);
       if (href) {
         location.href = href;
@@ -115,6 +123,9 @@
 
     try {
       if (localStorage.getItem(HINT_KEY) === "1") return;
+    } catch (e) {}
+    try {
+      if (sessionStorage.getItem(CHOSE_EN_KEY) === "1") return;
     } catch (e) {}
 
     // The only people who see this bar are the ones whose browser asks for
