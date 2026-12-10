@@ -229,6 +229,11 @@
       }
 
       var email = form.elements.email.value.trim();
+
+      // A short reference the client can quote. Made here in the browser: the
+      // mail service returns no reference of its own, so we never claim one.
+      var reference = makeReference();
+
       var payload = {
         access_key: FORM_CONFIG.accessKey,
         subject: FORM_CONFIG.subject,
@@ -240,7 +245,8 @@
         service: form.elements.service.value,
         message: form.elements.message.value.trim(),
         botcheck: honey && honey.value ? honey.value : "",
-        page: location.href
+        page: location.href,
+        reference: reference
       };
 
       sending = true;
@@ -266,7 +272,9 @@
         })
         .then(function () {
           form.reset();
-          setStatus("ok", "<strong>" + escapeHtml(t("okTitle")) + "</strong><br>" + escapeHtml(t("okText")));
+          setStatus("ok", "<strong>" + escapeHtml(t("okTitle")) + "</strong><br>"
+            + escapeHtml(t("okRefLabel")) + ": <bdi dir=\"ltr\">" + escapeHtml(reference) + "</bdi><br>"
+            + escapeHtml(t("okText").replace("{window}", t("replyWindow"))));
           if (statusBox) statusBox.scrollIntoView({ block: "center", behavior: "smooth" });
         })
         .catch(function (error) {
@@ -313,6 +321,17 @@
         if (key) box.textContent = t(key);
       });
     });
+  }
+
+  function makeReference() {
+    // BLN-XXXX-XX: short enough to read over the phone, random enough not to collide.
+    var stamp = Date.now().toString(36).toUpperCase().slice(-4);
+    var salt = "";
+    var alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+    for (var i = 0; i < 2; i += 1) {
+      salt += alphabet.charAt(Math.floor(Math.random() * alphabet.length));
+    }
+    return "BLN-" + stamp + "-" + salt;
   }
 
   function mailtoLink() {

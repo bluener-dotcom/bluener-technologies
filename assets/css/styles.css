@@ -851,6 +851,16 @@ html { overflow-x: clip; }
 .form-status a { text-decoration: underline; text-underline-offset: 3px; }
 .form-submit { width: 100%; cursor: pointer; }
 .form-submit.is-loading { pointer-events: none; opacity: .75; }
+
+/* FAQ answers that carry a list (the maintenance answer) */
+.faq details ul { margin: 0; padding: 0 20px 14px; display: grid; gap: 7px; list-style: none; }
+.faq details ul li { position: relative; padding-inline-start: 16px; color: var(--muted); font-size: 14.5px; line-height: 1.7; }
+.faq details ul li::before { content: ""; position: absolute; inset-inline-start: 0; top: 9px; width: 5px; height: 5px; border-radius: 50%; background: var(--cyan); }
+
+/* the WhatsApp button beside the form's send button */
+.form-actions { display: grid; gap: 10px; }
+.form-whatsapp { display: inline-flex; align-items: center; justify-content: center; gap: 9px; width: 100%; }
+.form-whatsapp .wa-icon { width: 17px; height: 17px; flex: none; }
 .form-legal { font-size: 11px; color: #7b90a9; }
 
 /* ----------------------------------------------------------------- notice */
