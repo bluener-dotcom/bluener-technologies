@@ -78,7 +78,7 @@ const translations = {
     /* ----------------------------------------------------------- services */
     servicesKicker: "SERVICES",
     servicesTitle: "What we <span>do.</span>",
-    servicesLead: "We begin with three core services our team can deliver to a professional standard right now. Maintenance comes after the build, once the site is live. Everything else waits until we have the people and the experience to do it properly.",
+    servicesLead: "We begin with three core services our team can deliver to a professional standard right now. Maintenance is separate, optional and paid: 1,000 EGP a month from day 31. Everything else waits until we have the people and the experience to do it properly.",
 
     sd1Title: "Web Development",
     sd1Desc: "We design and build company websites, admin dashboards and landing pages: fast, responsive, and structured so they can grow with the business.",
@@ -482,7 +482,7 @@ const translations = {
     titleContact: "Start a project | Bluener Technologies",
 
     descHome: "Bluener Technologies builds company websites, admin dashboards and online stores in Egypt. We agree the scope in writing before the first line of code, and reply to every request within one working day.",
-    descServices: "Web development, UI/UX design and e-commerce builds, each with what it includes and what it costs. Websites start from 6,000 EGP, with maintenance after the site is live.",
+    descServices: "Web development, UI/UX design and e-commerce builds, with what each includes and costs. Websites start from 6,000 EGP; maintenance is optional and paid.",
     descPortfolio: "Four demos we built ourselves: a store with its admin panel, an academy site and a landing page. Screenshots and a short walk-through of each, all labelled as demos.",
     descAbout: "Who Bluener Technologies is, how we scope a project before any code is written, and what we hold ourselves to on every build.",
     descTeam: "The roles inside the Bluener Technologies team and what each one is responsible for.",
@@ -578,7 +578,7 @@ const translations = {
     /* ----------------------------------------------------------- services */
     servicesKicker: "الخدمات",
     servicesTitle: "ما <span>نقدمه.</span>",
-    servicesLead: "نبدأ بثلاث خدمات أساسية يستطيع فريقنا تنفيذها بمستوى احترافي الآن. والصيانة تأتي بعد التنفيذ، بعد إطلاق الموقع. وما عداها ينتظر حتى يتوفر لدينا الفريق والخبرة اللازمة لتنفيذه بشكل صحيح.",
+    servicesLead: "نبدأ بثلاث خدمات أساسية يستطيع فريقنا تنفيذها بمستوى احترافي الآن. والصيانة منفصلة واختيارية ومدفوعة: 1,000 جنيه شهريًا من اليوم 31. وما عداها ينتظر حتى يتوفر لدينا الفريق والخبرة اللازمة لتنفيذه بشكل صحيح.",
 
     sd1Title: "تطوير المواقع",
     sd1Desc: "نصمم ونطوّر مواقع الشركات ولوحات التحكم الإدارية وصفحات الهبوط: سريعة ومتجاوبة ومبنية بشكل يسمح لها بالنمو مع النشاط.",
@@ -982,7 +982,7 @@ const translations = {
     titleContact: "ابدأ مشروعك | Bluener Technologies",
 
     descHome: "Bluener Technologies تبني مواقع الشركات ولوحات التحكم والمتاجر الإلكترونية في مصر. نتفق على نطاق العمل كتابةً قبل أول سطر كود، ونرد على كل طلب خلال يوم عمل واحد.",
-    descServices: "تطوير مواقع، وتصميم واجهات وتجربة مستخدم، ومتاجر إلكترونية، مع ما تشمله كل خدمة وسعرها. المواقع تبدأ من 6,000 جنيه، والصيانة بعد أن يصبح الموقع جاهزًا.",
+    descServices: "تطوير مواقع، وتصميم واجهات وتجربة مستخدم، ومتاجر إلكترونية، مع ما تشمله كل خدمة وسعرها. المواقع تبدأ من 6,000 جنيه، والصيانة اختيارية ومدفوعة.",
     descPortfolio: "أربعة نماذج بنيناها بأنفسنا: متجر مع لوحة تحكمه، وموقع أكاديمية، وصفحة هبوط، مع صور وجولة قصيرة داخل كل واحد، وكلها موضّحة كنماذج.",
     descAbout: "من هي Bluener Technologies، وكيف نحدد نطاق المشروع قبل كتابة أي كود، وما نتعهد به في كل عمل.",
     descTeam: "الأدوار داخل فريق Bluener Technologies ومسؤولية كل دور.",
