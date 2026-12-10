@@ -1260,6 +1260,24 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
   object-position: top center;
 }
 
+/* portfolio: the real store's flow video, inside the demo card */
+
+.project-video {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--line);
+  padding: 24px 26px 26px;
+  background: rgba(9, 22, 40, .35);
+}
+.project-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #0a1c33;
+}
+.project-video-cap { margin: 12px 0 0; color: var(--muted); font-size: 12.5px; line-height: 1.7; }
+
 /* keep the floating chat button off the price rows while they scroll */
 .wa-float { transition: opacity .2s var(--ease), transform .2s var(--ease), visibility .2s; }
 .wa-float.is-hidden { opacity: 0; visibility: hidden; transform: translateY(10px); pointer-events: none; }
