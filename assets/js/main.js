@@ -358,6 +358,25 @@
     paintRequestLang(e && e.detail ? e.detail : lang);
   });
 
+  /* --------------------------------------------- language on book-a-call */
+
+  // The booking button opens WhatsApp with the message already written. Which
+  // message depends on the language the visitor is reading, so the link is
+  // rebuilt whenever the language changes.
+  var bookLinks = document.querySelectorAll("a[data-book-call]");
+
+  var paintBookCall = function (current) {
+    Array.prototype.forEach.call(bookLinks, function (a) {
+      var url = current === "en" ? a.getAttribute("data-book-en") : a.getAttribute("data-book-ar");
+      if (url) a.setAttribute("href", url);
+    });
+  };
+
+  paintBookCall(lang);
+  document.addEventListener("bluener:lang", function (e) {
+    paintBookCall(e && e.detail ? e.detail : lang);
+  });
+
   /* ------------------------------------------- similar-project prefill */
 
   // contact.html?project=<slug> arrives with the message already written and a

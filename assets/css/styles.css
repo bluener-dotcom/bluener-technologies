@@ -1148,3 +1148,51 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
 .package-link { margin-top: 14px; font-size: 12.5px; }
 .package-link a { color: var(--cyan); text-decoration: none; border-bottom: 1px solid rgba(34, 211, 238, .35); padding-bottom: 2px; }
 .package-link a:hover { border-bottom-color: var(--cyan); }
+
+/* ---------------------------------------------------------- case study */
+
+.case-study { margin-top: 44px; max-width: 1080px; }
+.case-study h2 { font-size: clamp(22px, 2.4vw, 30px); margin: 10px 0 12px; }
+.case-honest { color: var(--muted); font-size: 15px; max-width: 720px; margin: 0 0 28px; }
+.case-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.case-block h3 { font-size: 16px; margin: 0 0 8px; color: var(--text); }
+.case-block p { color: var(--muted); font-size: 15px; margin: 0; }
+.case-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
+.case-shot { margin: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--bg2); }
+.case-shot img { display: block; width: 100%; height: auto; }
+.case-shot figcaption { font-size: 12.5px; color: var(--muted); padding: 10px 14px; border-top: 1px solid var(--line); }
+.case-shots-note { font-size: 12.5px; color: var(--muted); margin: 12px 0 0; }
+.case-study .project-actions { margin-top: 26px; }
+
+@media (max-width: 860px) {
+  .case-grid { grid-template-columns: 1fr; gap: 22px; }
+  .case-shots { grid-template-columns: 1fr; }
+}
+
+/* --------------------------------------------------------- step timing */
+
+.process-step .step-time {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-size: 11.5px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+
+/* ------------------------------------------------------- book-a-call */
+
+.book-note { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; }
+
+/* ---------------------------------------------------------------- faq */
+
+.faq { margin-top: 28px; max-width: 860px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--panel); margin-bottom: 10px; }
+.faq summary {
+  cursor: pointer; list-style: none; padding: 16px 20px; font-weight: 600;
+  color: var(--text); display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--cyan); font-weight: 400; font-size: 18px; line-height: 1; }
+.faq details[open] summary::after { content: "\2212"; }
+.faq details p { margin: 0; padding: 0 20px 18px; color: var(--muted); font-size: 15px; }

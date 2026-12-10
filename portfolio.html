@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=23">
+  <link rel="stylesheet" href="assets/css/styles.css?v=24">
   <script>
     (function () {
       var l = "ar";
@@ -220,18 +220,39 @@
           </div>
         </article>
 
-        <span class="section-kicker reveal" data-i18n="eduDetailKicker" style="display:block;margin:38px 0 14px">EDUPATH ACADEMY</span>
-        <div class="project-detail reveal">
-          <h2 data-i18n="eduBuildTitle">What the demo includes</h2>
-          <p data-i18n="eduDetail">EduPath Academy is an invented academy, made up for this demo, so nothing on it is a real school or a real offer. In the demo it teaches English, programming, graphic design and professional skills. The site takes a visitor from the first screen to a course they can read in full: the home page introduces the academy, the catalogue lists every course with its price, level and duration, and each course opens on its own page with the complete outline before the visitor is invited to get in touch.</p>
-          <ul class="project-list">
-            <li data-i18n="eduBuild1">Five pages — Home, Courses, Course Details, About Us and Contact — sharing one header, footer and navigation that works on phone and desktop.</li>
-            <li data-i18n="eduBuild2">A catalogue of eight courses, filterable by subject (English, programming, design, professional skills), with a live search box and a result count.</li>
-            <li data-i18n="eduBuild3">A detail page for each course: price, level, duration, lesson count, instructor, learning outcomes, requirements and the full module-by-module curriculum.</li>
-            <li data-i18n="eduBuild4">An enrolment prompt and an enquiry form with field-level validation and a clear confirmation state, plus a mobile menu and scroll-reveal motion throughout.</li>
-          </ul>
-          <h3 data-i18n="eduTechTitle">Built with</h3>
-          <p data-i18n="eduTech">Hand-written HTML, CSS and JavaScript — no framework and no page builder. The course content lives in one data file, so the catalogue and the detail pages stay in step, and the layout is responsive on phone and desktop.</p>
+        <div class="case-study reveal">
+          <span class="section-kicker" data-i18n="caseKicker">CASE STUDY</span>
+          <h2 data-i18n="caseTitle">EduPath Academy: the problem, what we built, and what it looks like</h2>
+          <p class="case-honest" data-i18n="caseHonest">EduPath is a demo we built ourselves, not a client engagement. The academy is invented; the problem it answers is a real one.</p>
+          <div class="case-grid">
+            <div class="case-block">
+              <h3 data-i18n="caseProblemTitle">The problem</h3>
+              <p data-i18n="caseProblemText">A training academy selling its courses through posts and messages. A visitor has no single place to read a course in full, and cannot see the price, level and duration before asking, so every question becomes a message, and anyone who does not get a quick answer leaves before understanding what they are buying.</p>
+            </div>
+            <div class="case-block">
+              <h3 data-i18n="caseBuiltTitle">What we built</h3>
+              <p data-i18n="caseBuiltText">A five-page site: Home, Courses, a page per course, About and Contact. A catalogue of eight courses filterable by subject, with live search and a result count. Each course opens on its own page with the price, level, duration, lesson count, outcomes, requirements and the full module-by-module curriculum. An enquiry form that checks every field, working on phone and desktop. Hand-written in HTML, CSS and JavaScript, with the course content in one data file, so the pages and the catalogue never drift apart.</p>
+            </div>
+          </div>
+          <div class="case-shots">
+            <figure class="case-shot">
+              <img src="assets/img/edupath-home.jpg" alt="EduPath Academy home page" loading="lazy" width="1280" height="800">
+              <figcaption data-i18n="caseShot1">Home page</figcaption>
+            </figure>
+            <figure class="case-shot">
+              <img src="assets/img/edupath-courses.jpg" alt="EduPath Academy course catalogue with filters and search" loading="lazy" width="1280" height="800">
+              <figcaption data-i18n="caseShot2">Course catalogue, with filters and search</figcaption>
+            </figure>
+            <figure class="case-shot">
+              <img src="assets/img/edupath-course.jpg" alt="EduPath Academy course page with the full curriculum" loading="lazy" width="1280" height="800">
+              <figcaption data-i18n="caseShot3">A course page with the full curriculum</figcaption>
+            </figure>
+          </div>
+          <p class="case-shots-note" data-i18n="caseShotsNote">Screenshots from the live demo, not mockups.</p>
+          <div class="project-actions">
+            <a class="button button-small project-visit" href="https://bluener-dotcom.github.io/edupath-academy/" target="_blank" rel="noopener"><span data-i18n="eduVisit">Open the demo</span><span class="visit-arrow" aria-hidden="true">&#8599;</span></a>
+            <a class="button button-small button-ghost project-request" href="contact.html?project=edupath#project-form"><span data-i18n="reqSimilar">Request a similar project</span></a>
+          </div>
         </div>
       </div>
     </section>
@@ -251,6 +272,7 @@
             <p data-i18n="homeCtaBandText">Tell us what you are trying to build.</p>
           </div>
           <div class="cta-actions">
+            <a class="button button-ghost" href="https://wa.me/201215225008" data-book-call data-book-ar="https://wa.me/201215225008?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C+%D8%A3%D8%B1%D9%8A%D8%AF+%D8%AD%D8%AC%D8%B2+%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9+%D9%82%D8%B5%D9%8A%D8%B1%D8%A9+%D8%B9%D9%86+%D9%85%D8%B4%D8%B1%D9%88%D8%B9+%D9%85%D9%88%D9%82%D8%B9." data-book-en="https://wa.me/201215225008?text=Hello%2C+I+would+like+to+book+a+short+call+about+a+website+project." target="_blank" rel="noopener" data-i18n="bookCall">Book a call</a>
             <a class="button" href="contact.html#project-form" data-i18n="homeCtaBandBtn">Talk to us</a>
             <a class="button button-ghost" href="services.html" data-i18n="homeCta2">Explore our services</a>
           </div>
@@ -313,8 +335,8 @@
     <span class="wa-float-text" data-i18n="waLabel">Chat on WhatsApp</span>
   </a>
 
-  <script src="assets/js/i18n.js?v=30"></script>
+  <script src="assets/js/i18n.js?v=31"></script>
   <script src="assets/js/config.js?v=17"></script>
-  <script src="assets/js/main.js?v=15"></script>
+  <script src="assets/js/main.js?v=16"></script>
 </body>
 </html>
