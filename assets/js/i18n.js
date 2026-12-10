@@ -337,20 +337,9 @@ const translations = {
     statusTitle: "Where we stand today",
     statusText: "Bluener is a newly founded company building its first body of work. We are honest about that stage: we take on projects we can deliver properly, we publish work only once it is real, and we would rather turn down a job than promise something the team cannot build.",
 
-    /* --------------------------------------------------------------- team */
-    teamKicker: "OUR TEAM",
-    teamTitle: "The person <span>behind the work.</span>",
-    teamLead: "Bluener is led by Salah Syed, who designs, builds and delivers every project himself, from the first conversation to the day after launch.",
 
 
-    role1Name: "Salah Syed",
-    role1Title: "Founder / Project Manager",
-    role1Desc: "Runs the company and the client relationship: sets the scope, keeps the schedule honest and makes the decisions that need one owner.",
-    role1Skills: "Client communication · Scoping · Planning",
 
-    joinTitle: "Want to join the team?",
-    joinText: "We are building the team role by role. If you work in development, design or client work and want to be considered, send us a short introduction.",
-    joinBtn: "Introduce yourself",
 
     /* ------------------------------------------------------------ contact */
     contactKicker: "CONTACT",
@@ -739,20 +728,9 @@ const translations = {
     statusTitle: "أين نقف اليوم",
     statusText: "Bluener شركة حديثة التأسيس تبني أول أعمالها. نحن صريحون في هذه المرحلة: نأخذ مشاريع نستطيع تنفيذها بشكل صحيح، ولا ننشر عملًا قبل أن يكون حقيقيًا، ونفضّل رفض مشروع على وعد لا يستطيع الفريق الوفاء به.",
 
-    /* --------------------------------------------------------------- team */
-    teamKicker: "الفريق",
-    teamTitle: "الشخص <span>خلف العمل.</span>",
-    teamLead: "يقود Bluener صلاح سيد، ويصمّم كل مشروع وينفّذه ويسلّمه بنفسه، من أول محادثة حتى اليوم التالي للإطلاق.",
 
 
-    role1Name: "صلاح سيد",
-    role1Title: "مدير الشركة",
-    role1Desc: "يدير الشركة وعلاقة العميل: يحدد النطاق، ويحافظ على جدول زمني واقعي، ويتخذ القرارات التي تحتاج مسؤولًا واحدًا.",
-    role1Skills: "التواصل مع العملاء · تحديد النطاق · التخطيط",
 
-    joinTitle: "تريد الانضمام للفريق؟",
-    joinText: "نبني الفريق دورًا بعد دور. إذا كنت تعمل في التطوير أو التصميم أو التعامل مع العملاء وتريد أن ننظر في ملفك، أرسل لنا تعريفًا مختصرًا عنك.",
-    joinBtn: "عرّفنا بنفسك",
 
     /* ------------------------------------------------------------ contact */
     contactKicker: "تواصل معنا",
