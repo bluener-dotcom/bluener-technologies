@@ -1,47 +1,14 @@
-/* ==========================================================================
-   BLUENER TECHNOLOGIES — config.js
+/* Bluener Technologies — site settings.
 
-   THE ONLY FILE THAT NEEDS EDITING TO SWITCH THE CONTACT FORM ON.
-   ==========================================================================
+   PROJECT_CONFIG lists the projects a visitor can ask for a similar one of.
+   Every portfolio card links to contact.html?project=<slug>, and the form
+   reads the name and the opening message for that slug from here, so a new
+   card needs one entry in this list and one link on the card.
 
-   HOW THE FORM WORKS
-   ------------------
-   The site is static: it has no server of its own. The form posts to
-   Web3Forms (web3forms.com), which forwards each submission by email to the
-   inbox that owns the access key.
-
-   STEP 1  Get the key (once)
-   Go to https://web3forms.com, enter the company inbox, and Web3Forms emails
-   an access key to that inbox. No account and no password.
-
-   STEP 2  Paste the key into the line below, inside the quotes:
-
-              accessKey: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
-
-   That is the whole switch. Save, re-upload the site, and every submission
-   from the form is emailed to the inbox the key was issued for.
-
-   WHILE THE KEY IS EMPTY the form does not pretend to send: it shows the
-   visitor a message saying the form is not active yet and gives them the
-   company email address instead. A success message can only appear when
-   Web3Forms itself answers {"success": true} to a real submission.
-
-   CHANGING THE INBOX LATER
-   Get a new key for the new address and replace it below.
-   ========================================================================== */
-
-/* ==========================================================================
-   PORTFOLIO PROJECTS — used by the "request a similar project" button.
-
-   Each portfolio project links to the contact page as
-       contact.html?project=<slug>#project-form
-   and the contact form opens with the message already written, naming the
-   project the visitor came from.
-
-   ADDING A PROJECT IS ONE ENTRY HERE. Give it a slug, the project name and
-   the opening sentence in both languages, then point the project's button at
-   ?project=<slug>. Nothing else needs to change.
-   ========================================================================== */
+   FORM_CONFIG holds the contact form settings. The access key is a public
+   identifier for the company inbox, not a secret: Web3Forms uses it to route
+   each submission. Change it only if the inbox changes.
+*/
 
 const PROJECT_CONFIG = {
   param: "project",
@@ -87,14 +54,8 @@ const PROJECT_CONFIG = {
 };
 
 const FORM_CONFIG = {
-  // >>> PASTE THE WEB3FORMS ACCESS KEY BETWEEN THESE QUOTES <<<
   accessKey: "a0329acf-0755-406d-bc6b-82fd81d1d804",
-
   endpoint: "https://api.web3forms.com/submit",
   subject: "New project request — Bluener website",
   fromName: "Bluener Technologies website",
-
-  // Minimum seconds between page load and submit before a message is treated
-  // as a bot. A real visitor reads the form first.
-  minSeconds: 4
 };

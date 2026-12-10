@@ -1196,3 +1196,51 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
 .faq summary::after { content: "+"; color: var(--cyan); font-weight: 400; font-size: 18px; line-height: 1; }
 .faq details[open] summary::after { content: "\2212"; }
 .faq details p { margin: 0; padding: 0 20px 18px; color: var(--muted); font-size: 15px; }
+
+/* ------------------------------------- price table as cards on phones */
+
+.p-cell-label { display: none; }
+
+@media (max-width: 600px) {
+  .price-table { overflow-x: visible; border: 0; background: none; }
+  .price-table table { min-width: 0; display: block; }
+  .price-table thead { display: none; }
+  .price-table tbody,
+  .price-table tr,
+  .price-table td { display: block; width: 100%; }
+  .price-table tr {
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: rgba(16, 36, 61, .55);
+    padding: 14px 16px;
+    margin-bottom: 12px;
+  }
+  .price-table td { border: 0; padding: 3px 0; }
+  .price-table tbody tr:last-child td { border-bottom: 0; }
+  .price-table td.p-name-cell { margin-bottom: 4px; }
+  .price-table .p-base,
+  .price-table .p-offer { white-space: normal; }
+  .p-cell-label {
+    display: block;
+    margin-top: 8px;
+    font-size: 10.5px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .price-table td.p-name-cell .p-cell-label { display: none; }
+}
+
+/* ------------------------------------- demo cards: real screenshots */
+
+.project-browser img {
+  display: block;
+  width: 100%;
+  height: calc(100% - 26px);
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* keep the floating chat button off the price rows while they scroll */
+.wa-float { transition: opacity .2s var(--ease), transform .2s var(--ease), visibility .2s; }
+.wa-float.is-hidden { opacity: 0; visibility: hidden; transform: translateY(10px); pointer-events: none; }

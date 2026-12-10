@@ -377,6 +377,28 @@
     paintBookCall(e && e.detail ? e.detail : lang);
   });
 
+  /* ------------------------------------- chat button over the price table */
+
+  // On a phone the price table becomes a stack of cards, and the floating
+  // chat button would sit on top of the rows as they scroll past. Hide it
+  // while the pricing section is on screen, on small screens only.
+  var priceSection = document.getElementById("pricing");
+  var waFloat = document.querySelector(".wa-float");
+
+  if (priceSection && waFloat && "IntersectionObserver" in window) {
+    var narrow = window.matchMedia("(max-width: 600px)");
+    var watcher = new IntersectionObserver(function (entries) {
+      Array.prototype.forEach.call(entries, function (entry) {
+        if (!narrow.matches) { waFloat.classList.remove("is-hidden"); return; }
+        waFloat.classList.toggle("is-hidden", entry.isIntersecting);
+      });
+    }, { threshold: 0.02 });
+    watcher.observe(priceSection);
+    if (narrow.addEventListener) {
+      narrow.addEventListener("change", function () { waFloat.classList.remove("is-hidden"); });
+    }
+  }
+
   /* ------------------------------------------- similar-project prefill */
 
   // contact.html?project=<slug> arrives with the message already written and a
