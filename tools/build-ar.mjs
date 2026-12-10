@@ -41,6 +41,7 @@ const PAGES = [
   { file: "portfolio.html", key: "Portfolio", arFile: "ar/portfolio.html", arRel: "ar/portfolio.html", enRel: "portfolio.html" },
   { file: "about.html", key: "About", arFile: "ar/about.html", arRel: "ar/about.html", enRel: "about.html" },
   { file: "contact.html", key: "Contact", arFile: "ar/contact.html", arRel: "ar/contact.html", enRel: "contact.html" },
+  { file: "verify.html", key: "Verify", arFile: "ar/verify.html", arRel: "ar/verify.html", enRel: "verify.html" },
 ];
 
 /* The Arabic page decides its language from its own path, not from what the
