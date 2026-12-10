@@ -1344,3 +1344,59 @@ html[dir="rtl"] .project-facts b { letter-spacing: 0; }
 body:not([data-offer="on"]) .price-offer,
 body:not([data-offer="on"]) .p-offer,
 body:not([data-offer="on"]) .p-offer-head { display: none !important; }
+
+/* -------------------------------------------------- language suggestion
+
+   Created by main.js on the English pages only, for a visitor whose browser
+   asks for Arabic. It sits in normal flow above the header, so it never covers
+   the header or the hero, and it is not in the served HTML. */
+
+.lang-hint {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px clamp(16px, 4vw, 32px);
+  background: var(--panel);
+  border-bottom: 1px solid var(--line-strong);
+  color: var(--text);
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.lang-hint p { margin: 0; flex: 1 1 auto; color: var(--muted); }
+.lang-hint-go {
+  flex: 0 0 auto;
+  padding: 8px 18px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--blue);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s var(--ease);
+}
+.lang-hint-go:hover { background: #1d4ed8; }
+.lang-hint-close {
+  flex: 0 0 auto;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  transition: color .2s var(--ease), background .2s var(--ease);
+}
+.lang-hint-close:hover { color: var(--text); background: rgba(148, 180, 220, .12); }
+.lang-hint-go:focus-visible,
+.lang-hint-close:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+
+@media (max-width: 560px) {
+  .lang-hint { flex-wrap: wrap; row-gap: 8px; padding: 10px 16px; }
+  .lang-hint p { flex: 1 1 100%; }
+  .lang-hint-go { flex: 1 1 auto; }
+}

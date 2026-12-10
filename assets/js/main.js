@@ -88,6 +88,74 @@
     });
   });
 
+  /* ------------------------------------ Arabic suggestion on English pages */
+
+  // A visitor whose browser asks for Arabic, landing on an English page, is
+  // offered the same page in Arabic. It is only a suggestion: it never
+  // redirects, it never touches the address, and it stays out of the served
+  // HTML entirely. Dismissing it is remembered with one flag, which is not a
+  // language preference: the address still decides the language.
+  var HINT_KEY = "bluener-ar-hint";
+
+  (function () {
+    if (lang !== "en") return;
+    var arabicHref = html.getAttribute("data-alt-ar");
+    if (!arabicHref) return;
+
+    var wantsArabic = false;
+    try {
+      var tags = navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || ""];
+      wantsArabic = Array.prototype.some.call(tags, function (tag) {
+        return /^ar\b/i.test(String(tag));
+      });
+    } catch (e) {}
+    if (!wantsArabic) return;
+
+    try {
+      if (localStorage.getItem(HINT_KEY) === "1") return;
+    } catch (e) {}
+
+    var bar = document.createElement("div");
+    bar.className = "lang-hint";
+    bar.setAttribute("role", "region");
+    bar.setAttribute("aria-label", "Language suggestion");
+
+    var text = document.createElement("p");
+    text.textContent = "This page is also available in Arabic.";
+
+    var go = document.createElement("button");
+    go.type = "button";
+    go.className = "lang-hint-go";
+    go.lang = "ar";
+    go.textContent = "العربية";
+    go.setAttribute("aria-label", "View this page in Arabic");
+
+    var close = document.createElement("button");
+    close.type = "button";
+    close.className = "lang-hint-close";
+    close.setAttribute("aria-label", "Dismiss");
+    close.innerHTML = "&#215;";
+
+    go.addEventListener("click", function () {
+      var href = counterpartHref("ar") || arabicHref;
+      if (href) location.href = href;
+    });
+
+    close.addEventListener("click", function () {
+      try { localStorage.setItem(HINT_KEY, "1"); } catch (e) {}
+      var next = bar.nextElementSibling;
+      bar.parentNode.removeChild(bar);
+      if (next && next.focus) next.focus();
+    });
+
+    bar.appendChild(text);
+    bar.appendChild(go);
+    bar.appendChild(close);
+    document.body.insertBefore(bar, document.body.firstChild);
+  })();
+
   /* --------------------------------------------------------- mobile menu */
 
   var menuToggle = document.querySelector("[data-menu-toggle]");

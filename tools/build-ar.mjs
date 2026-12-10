@@ -33,7 +33,7 @@ import path from "node:path";
 
 const BASE = "https://bluener-dotcom.github.io/bluener-technologies/";
 const AR_DIR = "ar";
-const MAIN_JS_VERSION = "19";
+const MAIN_JS_VERSION = "21";
 
 const PAGES = [
   { file: "index.html", key: "Home", arFile: "ar/index.html", arRel: "ar/", enRel: "" },
