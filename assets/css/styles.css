@@ -1292,3 +1292,14 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
 .case-limit { margin: 26px 0 0; padding: 14px 16px; border: 1px solid rgba(34,211,238,.22); background: rgba(34,211,238,.05); border-radius: 12px; font-size: 14.5px; line-height: 1.75; color: #b9cbdd; }
 .case-limit strong { color: #e7eef7; font-weight: 600; }
 .case-study + .case-study { margin-top: 56px; padding-top: 44px; border-top: 1px solid var(--line); }
+
+/* ------------------------------------------------------- founding offer
+
+   The founding offer is advertised in one place only: the marked offer block
+   in services.html and the offer column of the price table there. Both are
+   shown while <body> carries data-offer="on", so removing that one attribute
+   ends the offer and leaves nothing behind that still advertises it. */
+
+body:not([data-offer="on"]) .price-offer,
+body:not([data-offer="on"]) .p-offer,
+body:not([data-offer="on"]) .p-offer-head { display: none !important; }

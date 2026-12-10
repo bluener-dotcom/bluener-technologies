@@ -45,7 +45,7 @@
     })();
   </script>
 </head>
-<body data-page="Services">
+<body data-page="Services" data-offer="on">
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="index.html" aria-label="Bluener Technologies — home">
@@ -187,10 +187,12 @@
             <p data-i18n="sd4Desc">We look after the site once it is live and in use.</p>
             <ul class="detail-list">
               <li data-i18n="sd4Li1">Text and image edits, up to two hours a month</li>
-              <li data-i18n="sd4Li2">Backups kept, so there is a copy to fall back on</li>
-              <li data-i18n="sd4Li3">Watching the site, so a broken page or a certificate about to expire is caught early</li>
+              <li data-i18n="sd4Li2">Backups: the site's code is kept in a repository, and that repository is the backup</li>
+              <li data-i18n="sd4Li3">Monitoring: whether the site is up, and whether the security certificate is valid</li>
               <li data-i18n="sd4Li7">Backups and monitoring on working days</li>
               <li data-i18n="sd4Li4">Repairs up to four hours a month inside the plan, with anything beyond that quoted separately</li>
+              <li data-i18n="sd4Li8">A repair is something that used to work and stopped working, and it counts inside those four hours. Any addition or change in behaviour or design is a new feature, and it is quoted separately.</li>
+              <li data-i18n="sd4Li9">If the site is hosted elsewhere, the plan covers the site's code only, and a failure that comes from the hosting or the server is outside it.</li>
               <li data-i18n="sd4Li5">The person who built the site answers when something is wrong</li>
               <li data-i18n="sd4Li6">A reply within one working day</li>
             </ul>
@@ -223,7 +225,7 @@
               <tr>
                 <th data-i18n="priceColService">Service</th>
                 <th data-i18n="priceColFrom">Starting from</th>
-                <th data-i18n="priceColOffer">Founding offer</th>
+                <th class="p-offer-head" data-i18n="priceColOffer">Founding offer</th>
               </tr>
             </thead>
             <tbody>
@@ -286,9 +288,19 @@
           </ul>
           <p style="margin-top:12px" data-i18n="incTimeNote">Delivery time depends on the size and complexity of the project and on the features it needs, and the final date is set in the written quote.</p>
         </div>
+        <!-- ==================== FOUNDING OFFER — START ====================
+             This block and the "FOUNDING OFFER COPY" group in
+             assets/js/i18n.js (one group per language) are the only places the
+             offer is written. It is all shown while the <body> tag of this
+             page carries data-offer="on".
+             TO END THE OFFER: delete data-offer="on" from the <body> tag of
+             this page. That hides this block and the offer column of the price
+             table in one edit. Then, if you want the copy gone too, delete
+             this block and the two marked key groups in assets/js/i18n.js.
+             ==================== FOUNDING OFFER — END ==================== -->
         <div class="price-offer reveal">
-          <strong data-i18n="offerTitle">Founding offer: 30% off for the first three clients.</strong>
-          <span data-i18n="offerText">The offer ends when the third client signs. The admin dashboard and the monthly maintenance plan are excluded from it.</span>
+          <strong data-i18n="offerTitle"></strong>
+          <span data-i18n="offerText"></span>
         </div>
         <div class="price-other reveal">
           <strong data-i18n="otherTitle">Something not listed?</strong>
