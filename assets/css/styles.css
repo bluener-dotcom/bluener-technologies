@@ -1266,3 +1266,10 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
 
 .about-owner { margin-top: 26px; font-size: 15.5px; color: #cfe0f2; }
 .footer-owner { margin: 12px 0 0; font-size: 13px; letter-spacing: .02em; color: #cfe0f2; }
+
+/* portfolio: stated limits + case-study limits */
+.project-limit { margin: 14px 0 0; padding: 10px 12px; border-inline-start: 2px solid rgba(34,211,238,.55); background: rgba(34,211,238,.06); border-radius: 0 8px 8px 0; font-size: 12.5px; line-height: 1.65; color: #a9bdd4; }
+[dir="rtl"] .project-limit { border-radius: 8px 0 0 8px; }
+.case-limit { margin: 26px 0 0; padding: 14px 16px; border: 1px solid rgba(34,211,238,.22); background: rgba(34,211,238,.05); border-radius: 12px; font-size: 14.5px; line-height: 1.75; color: #b9cbdd; }
+.case-limit strong { color: #e7eef7; font-weight: 600; }
+.case-study + .case-study { margin-top: 56px; padding-top: 44px; border-top: 1px solid var(--line); }
