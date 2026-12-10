@@ -73,6 +73,15 @@ const PROJECT_CONFIG = {
         en: "Hello, I would like a project similar to the Nool admin dashboard demo. Here is what I have in mind: ",
         ar: "مرحبًا، أرغب في مشروع مشابه لنموذج لوحة تحكم نُول. وهذا ما أفكر فيه: "
       }
+    },
+    "zulal": {
+      name: { en: "the Zulal landing page demo", ar: "صفحة «زُلال» التجريبية" },
+      // Must match the value of an <option> in the contact form's service list.
+      service: "Web Development",
+      message: {
+        en: "Hello, I would like a project similar to the Zulal landing page demo. Here is what I have in mind: ",
+        ar: "مرحبًا، أرغب في مشروع مشابه لصفحة «زُلال» التجريبية. وهذا ما أفكر فيه: "
+      }
     }
   }
 };
