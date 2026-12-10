@@ -44,7 +44,7 @@ const translations = {
     stripDelivery: "DELIVERY",
 
     homeServicesKicker: "WHAT WE DO",
-    homeServicesTitle: "Four services, <span>done properly.</span>",
+    homeServicesTitle: "Three services, <span>done properly.</span>",
     homeServicesIntro: "We start with the areas our team can deliver well today. We do not advertise work we cannot carry out.",
     svc1Title: "Web Development",
     svc1Text: "Company websites, admin dashboards and landing pages built to be fast, responsive and easy to maintain.",
@@ -539,7 +539,7 @@ const translations = {
     stripDelivery: "تسليم",
 
     homeServicesKicker: "ماذا نقدم",
-    homeServicesTitle: "أربع خدمات <span>ننفذها بإتقان.</span>",
+    homeServicesTitle: "ثلاث خدمات <span>ننفذها بإتقان.</span>",
     homeServicesIntro: "نبدأ بالمجالات التي يستطيع فريقنا تنفيذها بجودة الآن، ولا نعلن عن عمل لا نقدر على إنجازه.",
     svc1Title: "تطوير المواقع",
     svc1Text: "مواقع الشركات ولوحات التحكم الإدارية وصفحات الهبوط، سريعة ومتجاوبة وسهلة الصيانة.",
