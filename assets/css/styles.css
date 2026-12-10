@@ -1261,3 +1261,8 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
 .price-table .p-demo-link:focus-visible { color: #fff; border-bottom-color: var(--cyan); }
 .price-table .p-demo-arrow { font-size: 11px; margin-inline-start: 4px; display: inline-block; }
 [dir="rtl"] .price-table .p-demo-arrow { transform: scaleX(-1); }
+
+/* ------------------------------------- owner name */
+
+.about-owner { margin-top: 26px; font-size: 15.5px; color: #cfe0f2; }
+.footer-owner { margin: 12px 0 0; font-size: 13px; letter-spacing: .02em; color: #cfe0f2; }

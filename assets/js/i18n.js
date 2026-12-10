@@ -314,6 +314,7 @@ const translations = {
     storyTitle: "Our story",
     storyP1: "Bluener began with a simple observation: many businesses are sold a website that looks impressive and does very little. We wanted to work the other way round — understand the problem first, then build the smallest, most useful thing that solves it well.",
     storyP2: "We are at the beginning of that work. The team is small, the standards are not. Every project is scoped in writing, delivered in stages you can review, and handed over with the files and the knowledge to run it.",
+    aboutOwner: "Bluener is run by Salah Syed.",
 
     visionTitle: "Vision",
     visionText: "To become a trusted technology company delivering practical, scalable digital solutions for clients in Egypt and international markets.",
@@ -715,6 +716,7 @@ const translations = {
     storyTitle: "قصتنا",
     storyP1: "بدأت Bluener من ملاحظة بسيطة: كثير من الأنشطة التجارية تُباع لها مواقع تبدو مبهرة ولا تفعل الكثير. أردنا أن نفعل العكس؛ أن نفهم المشكلة أولًا، ثم نبني أصغر حل مفيد يحلها بشكل جيد.",
     storyP2: "نحن في بداية هذا الطريق. الفريق صغير، أما المعايير فليست كذلك. كل مشروع يُحدد نطاقه كتابةً، ويُسلَّم على مراحل يمكنك مراجعتها، ويُسلَّم معه الملفات والمعرفة اللازمة لتشغيله.",
+    aboutOwner: "يدير بلونر Salah Syed.",
 
     visionTitle: "الرؤية",
     visionText: "أن تصبح Bluener شركة تقنية موثوقة تقدّم حلولًا رقمية عملية وقابلة للتطوير للعملاء في مصر والأسواق العالمية.",
