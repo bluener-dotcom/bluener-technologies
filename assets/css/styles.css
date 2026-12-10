@@ -1010,10 +1010,11 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
 
 /* ------------------------------------------------------- ambient motion
 
-   Three very slow, transform-only loops: the grid drifts by exactly one tile
-   per cycle so the loop is seamless, the glow breathes position and size a
-   little, and the meridians on the sphere turn. Nothing here touches layout,
-   paint or text, and every part stops dead under prefers-reduced-motion. */
+   Five transform-only loops: the grid drifts by exactly one tile per cycle
+   so the loop is seamless, the glow breathes position and size a little, the
+   meridians on the sphere turn, and the two orbit rings turn in opposite
+   directions at different speeds. Nothing here touches layout, paint or text,
+   and every part stops dead under prefers-reduced-motion. */
 
 @media (prefers-reduced-motion: no-preference) {
   .hero-grid-drift { animation: heroGridDrift 90s linear infinite alternate; }
