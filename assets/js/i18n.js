@@ -405,7 +405,7 @@ const translations = {
     infoEmailLabel: "EMAIL",
     infoEmailNote: "This is the company inbox. Project enquiries sent through the form below arrive here.",
     infoWhereLabel: "WHERE WE WORK",
-    infoWhereValue: "Cairo, Egypt — working with clients remotely",
+    infoWhereValue: "Egypt — working with clients remotely",
     infoWhereNote: "Meetings by arrangement.",
 
     formTitle: "Project request",
@@ -868,7 +868,7 @@ const translations = {
     infoEmailLabel: "البريد الإلكتروني",
     infoEmailNote: "هذا بريد الشركة. طلبات المشاريع المرسلة من النموذج أدناه تصل إليه.",
     infoWhereLabel: "مكان العمل",
-    infoWhereValue: "القاهرة، مصر — مع عملاء عن بُعد",
+    infoWhereValue: "مصر — مع عملاء عن بُعد",
     infoWhereNote: "الاجتماعات بترتيب مسبق.",
 
     formTitle: "طلب مشروع",
