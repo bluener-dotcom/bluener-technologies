@@ -203,7 +203,7 @@ const translations = {
 
     /* --------------------------------------------- portfolio: limits + case studies */
     limitEdu: "Limit: the courses, prices, tutors and testimonials on the demo are sample content, and its enquiry form does not send anywhere.",
-    limitStore: "Limit: the cart is kept in your browser only. There is no payment or order system behind the checkout, so nothing is charged and no order is placed.",
+    limitStore: "Limit: the cart is kept in your browser only. There is no payment, order or shipping system behind the checkout, so nothing is charged, no order is placed and nothing is delivered.",
     limitAdmin: "Limit: the dashboard runs on a fixed set of demo data in the browser. There is no server, no database and no real sign-in.",
     limitZulal: "Limit: the booking form is a simulation. No appointment is booked and nothing is sent, and the prices are sample data.",
     csForTitle: "What it is for",
@@ -626,7 +626,7 @@ const translations = {
 
     /* --------------------------------------------- portfolio: limits + case studies */
     limitEdu: "الحد: الدورات والأسعار والمدرّبون وآراء الطلاب في النموذج محتوى توضيحي، ونموذج الاستفسار لا يُرسل إلى أي جهة.",
-    limitStore: "الحد: السلة تُحفظ في متصفحك وحده. لا يوجد نظام دفع ولا نظام طلبات خلف إتمام الطلب، فلا يُخصم مبلغ ولا يُسجَّل طلب.",
+    limitStore: "الحد: السلة تُحفظ في متصفحك وحده. لا يوجد نظام دفع ولا نظام طلبات ولا شحن خلف إتمام الطلب، فلا يُخصم مبلغ ولا يُسجَّل طلب ولا يُسلَّم شيء.",
     limitAdmin: "الحد: اللوحة تعمل على بيانات تجريبية ثابتة داخل المتصفح. لا يوجد خادم ولا قاعدة بيانات ولا تسجيل دخول حقيقي.",
     limitZulal: "الحد: نموذج الحجز محاكاة. لا يُسجَّل موعد ولا يُرسَل شيء، والأسعار بيانات تجريبية.",
     csForTitle: "ما الغرض منه",
@@ -640,7 +640,7 @@ const translations = {
     csStoreDoes: "متجر من سبع صفحات: الرئيسية، والمتجر، وصفحة لكل منتج، والسلة، وإتمام الطلب، وتأكيد الطلب، والسياسات. الكتالوج مقسّم إلى أربعة أقسام مع تصفية وبحث. وصفحة المنتج تحمل المقاسات والألوان والمخزون والسعر ومنتجات مشابهة. وسلة جانبية ترافق الزائر بين الصفحات وتحفظ محتواها في المتصفح، ونموذج إتمام طلب يتحقق من كل حقل قبل أن يقبل الطلب.",
     csStoreFeatures: "سلة تبقى كما هي بعد تغيير الصفحة وبعد إعادة فتح المتصفح، وحقل لكود خصم، وإدارة الكميات والخيارات، وخيارات مرتبطة بالمخزون، ونموذج إتمام طلب مُتحقَّق منه مع طريقتَي دفع محاكاتين، وواجهة عربية كاملة من اليمين إلى اليسار.",
     csStoreTech: "HTML وCSS وJavaScript مكتوبة يدويًا، بلا إطار عمل وبلا خطوة بناء. بيانات المنتجات في ملف بيانات واحد، وحالة السلة في التخزين المحلي للمتصفح.",
-    csStoreLimit: "ما لا يفعله: لا يوجد دفع، ولا خادم طلبات، ولا نظام مخزون. إتمام الطلب محاكاة، فلا يُخصم أي مبلغ، ولا يصل طلب إلى أي جهة، والسلة موجودة في المتصفح الذي تستخدمه فقط.",
+    csStoreLimit: "ما لا يفعله: لا يوجد دفع، ولا خادم طلبات، ولا نظام مخزون، ولا شحن. إتمام الطلب محاكاة، فلا يُخصم أي مبلغ، ولا يصل طلب إلى أي جهة، ولا يُحسب أي شحن، والسلة موجودة في المتصفح الذي تستخدمه فقط.",
     csAdminTitle: "لوحة تحكم نُول: الإدارة الخلفية للمتجر نفسه",
     csAdminHonest: "اللوحة نموذج بنيناه بأنفسنا على بيانات مُتخيَّلة للعلامة المُتخيَّلة نفسها. لا عميل ولا متجر حقيقي وراءها.",
     csAdminFor: "النصف الآخر من إدارة متجر: أن ترى ما بِيع اليوم، وتنقل الطلبات بين حالاتها، وتتحقق من المخزون قبل أن ينفد، وتنظر في العملاء. النموذج موجود ليُظهر شكل هذه الشاشة حين تُبنى بشكل صحيح، لا تُركَّب على عجل.",
