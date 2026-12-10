@@ -78,7 +78,7 @@ const translations = {
     /* ----------------------------------------------------------- services */
     servicesKicker: "SERVICES",
     servicesTitle: "What we <span>do.</span>",
-    servicesLead: "We begin with three areas our team can deliver to a professional standard right now, and we look after what we build once it is live. Everything else waits until we have the people and the experience to do it properly.",
+    servicesLead: "We begin with three core services our team can deliver to a professional standard right now. Maintenance comes after the build, once the site is live. Everything else waits until we have the people and the experience to do it properly.",
 
     sd1Title: "Web Development",
     sd1Desc: "We design and build company websites, admin dashboards and landing pages: fast, responsive, and structured so they can grow with the business.",
@@ -115,9 +115,9 @@ const translations = {
     sd3A1: "A store where you can edit your own products and prices",
     sd3A2: "Product and order setup",
     sd3A3: "A walkthrough of day-to-day store management",
-    sd3PayNote: "Real payments run through the payment gateway on your own merchant account, which needs your commercial registration and tax card. The store and the checkout are delivered built and connected, and Bluener does not collect the money in its own name. The follow-up that comes with running a live store is not part of the build price.",
+    sd3PayNote: "The merchant account and the payment gateway's own fees belong to you, and they are not part of our price. We build the store and the connection to the gateway. Before handover we test the payment flow against the gateway's test environment, and switching it live needs your live merchant account. The follow-up that comes with running a live store is not part of the build price.",
     sd4Title: "Maintenance",
-    sd4Desc: "We look after the site once it is live and in use.",
+    sd4Desc: "Maintenance comes after the build, and it is not one of the three core services: we look after the site once it is live and in use.",
     sd4Li1: "Text and image edits, up to two hours a month",
     sd4Note: "New pages or new sections are quoted separately.",
     sd4Li2: "Backups: the site's code is kept in a repository, and that repository is the backup",
@@ -126,6 +126,9 @@ const translations = {
     sd4Li4: "Repairs up to four hours a month inside the plan, with anything beyond that quoted separately",
     sd4Li8: "A repair is something that used to work and stopped working, and it counts inside those four hours. Any addition or change in behaviour or design is a new feature, and it is quoted separately.",
     sd4Li9: "If the site is hosted elsewhere, the plan covers the site's code only, and a failure that comes from the hosting or the server is outside it.",
+    sd4Li10: "A backup is taken before every change we make, and it is kept for 30 days",
+    sd4Li11: "Repair hours that are not used in a month do not carry over to the next month",
+    sd4Li12: "Problems caused by third-party plugins, or by edits made outside the plan, are not included",
     sd4Li5: "The person who built the site answers when something is wrong",
     sd4Li6: "A reply within one working day",
     sd4Aside: "What you receive",
@@ -155,6 +158,9 @@ const translations = {
     termsTitle: "Terms, in short",
     term1: "50% to start and 50% at handover.",
     term2: "Two rounds of revisions inside the price, and any further revision is quoted separately.",
+    termDef1: "A revision round is one consolidated list of feedback from you.",
+    termDef2: "A bug fix is correcting an agreed function that does not work as described.",
+    termDef3: "A new feature, or a change of scope, is quoted separately.",
     term3: "Full ownership transfers to you once the final payment is made.",
 
     /* ------------------------------------------------------------- pricing */
@@ -174,7 +180,7 @@ const translations = {
     p4Note: "For a project that is not a store: a custom site that needs a dashboard for its own data (products, orders, content) through a simple interface. A store's own admin is part of the store price instead.",
     p4Base: "25,000 EGP",
     p5Name: "UI/UX design",
-    p5Note: "Per screen, minimum project of six screens.",
+    p5Note: "Per screen, minimum project of six screens. A screen is one unique page layout, desktop and mobile included; variations of the same layout are quoted separately.",
     p5Base: "1,500 EGP per screen",
     p6Name: "Monthly maintenance",
     p6Note: "Billed monthly.",
@@ -218,7 +224,7 @@ const translations = {
 
     /* --------------------------------------------- portfolio: limits + case studies */
     limitEdu: "Limit: the courses, prices, tutors and testimonials on the demo are sample content, and its enquiry form does not send anywhere.",
-    limitStore: "Limit: the cart is kept in your browser only. There is no payment, order or shipping system behind the checkout, so nothing is charged, no order is placed and nothing is delivered.",
+    limitStore: "Limit of the linked demo: the cart is kept in your browser only. There is no payment, order or shipping system behind the checkout, so nothing is charged, no order is placed and nothing is delivered.",
     limitAdmin: "Limit: the dashboard runs on a fixed set of demo data in the browser. There is no server, no database and no real sign-in.",
     limitZulal: "Limit: the booking form is a simulation. No appointment is booked and nothing is sent, and the prices are sample data.",
     csForTitle: "What it is for",
@@ -279,7 +285,7 @@ const translations = {
     uiuxDt2: "What you receive",
     uiuxDd2: "A screen map first, then a Figma file for each screen, an editable file, and a short guide for the developer.",
     uiuxDt3: "What a screen means",
-    uiuxDd3: "One full page, with desktop and mobile together rather than two screens. Empty, loading and error states are counted inside that screen.",
+    uiuxDd3: "One screen is one unique page layout, with its desktop and mobile version together rather than two screens. Variations of the same layout are quoted separately. Empty, loading and error states are counted inside that screen.",
     uiuxDt4: "Not included",
     uiuxDd4: "Development, copywriting, imagery, and brand or logo work.",
 
@@ -534,7 +540,7 @@ const translations = {
     /* ----------------------------------------------------------- services */
     servicesKicker: "الخدمات",
     servicesTitle: "ما <span>نقدمه.</span>",
-    servicesLead: "نبدأ بثلاثة مجالات يستطيع فريقنا تنفيذها بمستوى احترافي الآن، ونتابع ما نبنيه بعد إطلاقه. وما عداها ينتظر حتى يتوفر لدينا الفريق والخبرة اللازمة لتنفيذه بشكل صحيح.",
+    servicesLead: "نبدأ بثلاث خدمات أساسية يستطيع فريقنا تنفيذها بمستوى احترافي الآن. والصيانة تأتي بعد التنفيذ، بعد إطلاق الموقع. وما عداها ينتظر حتى يتوفر لدينا الفريق والخبرة اللازمة لتنفيذه بشكل صحيح.",
 
     sd1Title: "تطوير المواقع",
     sd1Desc: "نصمم ونطوّر مواقع الشركات ولوحات التحكم الإدارية وصفحات الهبوط: سريعة ومتجاوبة ومبنية بشكل يسمح لها بالنمو مع النشاط.",
@@ -571,9 +577,9 @@ const translations = {
     sd3A1: "متجر تقدر تعدّل منتجاته وأسعاره بنفسك",
     sd3A2: "إعداد المنتجات والطلبات",
     sd3A3: "شرح عملي لإدارة المتجر يوميًا",
-    sd3PayNote: "تحصيل المدفوعات الفعلية يتم عبر بوابة الدفع على حساب التاجر الخاص بك، والذي يتطلب سجلك التجاري وبطاقتك الضريبية. ويُسلَّم المتجر ومسار الشراء مبنيًا ومتصلًا، ولا تحصّل بلونر الأموال باسمها. والمتابعة التي يتطلبها تشغيل متجر قائم ليست ضمن سعر التنفيذ.",
+    sd3PayNote: "حساب التاجر ورسوم بوابة الدفع نفسها تخصّك وليست ضمن سعرنا. ونبني المتجر والربط ببوابة الدفع. وقبل التسليم نختبر مسار الدفع على بيئة الاختبار الخاصة بالبوابة، وتحويله إلى التشغيل الفعلي يحتاج حساب التاجر الفعلي الخاص بك. والمتابعة التي يتطلبها تشغيل متجر قائم ليست ضمن سعر التنفيذ.",
     sd4Title: "الصيانة والمتابعة",
-    sd4Desc: "نعتني بالموقع بعد إطلاقه واستخدامه.",
+    sd4Desc: "الصيانة تأتي بعد التنفيذ، وليست واحدة من الخدمات الثلاث الأساسية: نعتني بالموقع بعد إطلاقه واستخدامه.",
     sd4Li1: "تعديلات النصوص والصور، بحد أقصى ساعتين شهريًا",
     sd4Note: "الصفحات أو الأقسام الجديدة تُسعَّر بشكل منفصل.",
     sd4Li2: "النسخ الاحتياطي: كود الموقع محفوظ في مستودع، وهذا المستودع هو النسخة الاحتياطية",
@@ -582,6 +588,9 @@ const translations = {
     sd4Li4: "إصلاحات بحد أقصى أربع ساعات شهريًا داخل الخطة، وأي زيادة على ذلك تُسعَّر بشكل منفصل",
     sd4Li8: "الإصلاح هو شيء كان يعمل ثم توقف، ويُحسب داخل الساعات الأربع. وأي إضافة أو تغيير في السلوك أو التصميم يُعدّ ميزة جديدة، ويُسعَّر بشكل منفصل.",
     sd4Li9: "إذا كان الموقع مستضافًا في مكان آخر، فالخطة تشمل كود الموقع فقط، وأي عطل يأتي من الاستضافة أو السيرفر خارجها.",
+    sd4Li10: "يُؤخذ نسخ احتياطي قبل كل تغيير نقوم به، ويُحفظ 30 يومًا",
+    sd4Li11: "ساعات الإصلاح غير المستخدمة في الشهر لا تُرحَّل إلى الشهر التالي",
+    sd4Li12: "الأعطال الناتجة عن إضافات خارجية، أو عن تعديلات تمت خارج الخطة، غير مشمولة",
     sd4Li5: "من بنى الموقع هو من يجيبك عند حدوث مشكلة",
     sd4Li6: "رد خلال يوم عمل واحد",
     sd4Aside: "ما تحصل عليه",
@@ -611,6 +620,9 @@ const translations = {
     termsTitle: "الشروط باختصار",
     term1: "50% عند البدء و50% عند التسليم.",
     term2: "جولتان للمراجعة داخل السعر، وأي تعديل إضافي يُحسب في عرض منفصل.",
+    termDef1: "جولة المراجعة هي قائمة واحدة مجمّعة من ملاحظاتك.",
+    termDef2: "إصلاح العطل هو تصحيح وظيفة متفق عليها لا تعمل كما هو موصوف.",
+    termDef3: "أي ميزة جديدة، أو تغيير في نطاق العمل، يُحسب في عرض منفصل.",
     term3: "تنتقل الملكية الكاملة إليك بعد سداد الدفعة الأخيرة.",
 
     /* --------------------------------------------------------------- الأسعار */
@@ -630,7 +642,7 @@ const translations = {
     p4Note: "لمشروع ليس متجرًا: موقع مخصص يحتاج إلى لوحة تحكم لإدارة بياناته (المنتجات والطلبات والمحتوى) من خلال واجهة بسيطة. أما لوحة إدارة المتجر فداخل سعر المتجر.",
     p4Base: "25,000 جنيه",
     p5Name: "تصميم واجهات وتجربة المستخدم",
-    p5Note: "لكل شاشة، بحد أدنى ست شاشات للمشروع.",
+    p5Note: "لكل شاشة، بحد أدنى ست شاشات للمشروع. الشاشة هي تصميم صفحة واحد فريد، بتصميم الحاسوب والهاتف معًا، وأي تنويعات على التصميم نفسه تُحسب في عرض منفصل.",
     p5Base: "1,500 جنيه لكل شاشة",
     p6Name: "صيانة شهرية",
     p6Note: "تُحتسب شهريًا.",
@@ -674,7 +686,7 @@ const translations = {
 
     /* --------------------------------------------- portfolio: limits + case studies */
     limitEdu: "الحد: الدورات والأسعار والمدرّبون وآراء الطلاب في النموذج محتوى توضيحي، ونموذج الاستفسار لا يُرسل إلى أي جهة.",
-    limitStore: "الحد: السلة تُحفظ في متصفحك وحده. لا يوجد نظام دفع ولا نظام طلبات ولا شحن خلف إتمام الطلب، فلا يُخصم مبلغ ولا يُسجَّل طلب ولا يُسلَّم شيء.",
+    limitStore: "حد الديمو المرتبط: السلة تُحفظ في متصفحك وحده. لا يوجد نظام دفع ولا نظام طلبات ولا شحن خلف إتمام الطلب، فلا يُخصم مبلغ ولا يُسجَّل طلب ولا يُسلَّم شيء.",
     limitAdmin: "الحد: اللوحة تعمل على بيانات تجريبية ثابتة داخل المتصفح. لا يوجد خادم ولا قاعدة بيانات ولا تسجيل دخول حقيقي.",
     limitZulal: "الحد: نموذج الحجز محاكاة. لا يُسجَّل موعد ولا يُرسَل شيء، والأسعار بيانات تجريبية.",
     csForTitle: "ما الغرض منه",
@@ -735,7 +747,7 @@ const translations = {
     uiuxDt2: "ما تستلمه",
     uiuxDd2: "خريطة الشاشات أولًا، ثم ملف Figma لكل شاشة، وهو ملف قابل للتعديل، ودليل مختصر للمطوّر.",
     uiuxDt3: "ما معنى شاشة",
-    uiuxDd3: "صفحة كاملة واحدة، بتصميم الحاسوب والهاتف معًا لا شاشتين منفصلتين، وتُحسب حالات الفراغ والتحميل والخطأ داخل الشاشة نفسها.",
+    uiuxDd3: "الشاشة الواحدة هي تصميم صفحة واحد فريد، بتصميم الحاسوب والهاتف معًا لا شاشتين منفصلتين. وأي تنويعات على التصميم نفسه تُحسب في عرض منفصل. وتُحسب حالات الفراغ والتحميل والخطأ داخل الشاشة نفسها.",
     uiuxDt4: "غير مشمول",
     uiuxDd4: "التنفيذ البرمجي، وكتابة النصوص، والصور، والهوية أو الشعار.",
 
