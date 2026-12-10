@@ -1059,3 +1059,31 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
   vertical-align: middle;
   margin-inline-end: 12px;
 }
+
+/* ------------------------------------------- store + dashboard demo art */
+
+.store-layout { height: 194px; background: #f5f8fc; padding: 14px; }
+.store-hero { height: 76px; border-radius: 7px; background: linear-gradient(135deg, #0c2b50, #1c5fa8); display: flex; align-items: flex-end; padding: 12px; }
+.store-hero span { display: block; width: 48%; height: 9px; border-radius: 5px; background: rgba(255, 255, 255, .78); }
+.store-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-top: 10px; }
+.store-grid i { height: 82px; border-radius: 6px; background: linear-gradient(135deg, #dcebf8, #b7d3ea); }
+
+.admin-layout { display: flex; height: 194px; }
+.admin-side { width: 22%; background: #0c2b50; padding: 13px 9px; display: grid; gap: 9px; align-content: start; }
+.admin-side i { height: 8px; border-radius: 4px; background: rgba(255, 255, 255, .26); }
+.admin-side i:first-child { background: var(--cyan); }
+.admin-main { flex: 1; background: #f5f8fc; padding: 13px; }
+.admin-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.admin-kpis i { height: 34px; border-radius: 5px; background: #e6eff8; border: 1px solid #cfdeee; }
+.admin-bars { display: flex; align-items: flex-end; gap: 7px; height: 100px; margin-top: 13px; }
+.admin-bars span { flex: 1; border-radius: 4px 4px 0 0; background: linear-gradient(180deg, #2563eb, #22d3ee); }
+.admin-bars span:nth-child(1) { height: 46%; }
+.admin-bars span:nth-child(2) { height: 68%; }
+.admin-bars span:nth-child(3) { height: 38%; }
+.admin-bars span:nth-child(4) { height: 88%; }
+.admin-bars span:nth-child(5) { height: 60%; }
+.admin-bars span:nth-child(6) { height: 74%; }
+
+.package-link { margin-top: 14px; font-size: 12.5px; }
+.package-link a { color: var(--cyan); text-decoration: none; border-bottom: 1px solid rgba(34, 211, 238, .35); padding-bottom: 2px; }
+.package-link a:hover { border-bottom-color: var(--cyan); }
