@@ -1244,3 +1244,20 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
 /* keep the floating chat button off the price rows while they scroll */
 .wa-float { transition: opacity .2s var(--ease), transform .2s var(--ease), visibility .2s; }
 .wa-float.is-hidden { opacity: 0; visibility: hidden; transform: translateY(10px); pointer-events: none; }
+
+/* ------------------------------------- price row links to the demo */
+
+.price-table .p-demo-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--cyan);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(34, 211, 238, .3);
+  padding-bottom: 1px;
+}
+.price-table .p-demo-link:hover,
+.price-table .p-demo-link:focus-visible { color: #fff; border-bottom-color: var(--cyan); }
+.price-table .p-demo-arrow { font-size: 11px; margin-inline-start: 4px; display: inline-block; }
+[dir="rtl"] .price-table .p-demo-arrow { transform: scaleX(-1); }
