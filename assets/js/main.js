@@ -328,6 +328,36 @@
       .replace(/"/g, "&quot;");
   }
 
+
+  /* ------------------------------------------- language on request links */
+
+  // A visitor who reads the site in Arabic and asks for a similar project
+  // should land on the contact form in Arabic, even if that browser has never
+  // stored a choice. Every "request a similar project" link carries the
+  // current language, so this works for every card without per-card wiring.
+  var requestLinks = document.querySelectorAll("a.project-request");
+
+  var paintRequestLang = function (current) {
+    Array.prototype.forEach.call(requestLinks, function (a) {
+      var href = a.getAttribute("href");
+      if (!href) return;
+      var hashAt = href.indexOf("#");
+      var hash = hashAt > -1 ? href.slice(hashAt) : "";
+      var rest = hashAt > -1 ? href.slice(0, hashAt) : href;
+      var qAt = rest.indexOf("?");
+      var base = qAt > -1 ? rest.slice(0, qAt) : rest;
+      var query = qAt > -1 ? rest.slice(qAt + 1) : "";
+      var params = new URLSearchParams(query);
+      params.set("lang", current);
+      a.setAttribute("href", base + "?" + params.toString() + hash);
+    });
+  };
+
+  paintRequestLang(lang);
+  document.addEventListener("bluener:lang", function (e) {
+    paintRequestLang(e && e.detail ? e.detail : lang);
+  });
+
   /* ------------------------------------------- similar-project prefill */
 
   // contact.html?project=<slug> arrives with the message already written and a

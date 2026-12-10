@@ -1135,6 +1135,16 @@ html[dir="rtl"] .slot-art svg { transform: scaleX(-1); }
 .admin-bars span:nth-child(5) { height: 60%; }
 .admin-bars span:nth-child(6) { height: 74%; }
 
+.lp-layout { height: 194px; background: #f5f8fc; padding: 14px; }
+.lp-hero { height: 118px; border-radius: 7px; background: linear-gradient(135deg, #0c2b50, #1b6bb5); padding: 18px 16px; display: flex; flex-direction: column; gap: 8px; }
+.lp-line { display: block; height: 9px; border-radius: 5px; background: rgba(255, 255, 255, .82); }
+.lp-line-a { width: 72%; }
+.lp-line-b { width: 52%; background: rgba(255, 255, 255, .5); }
+.lp-cta { display: block; width: 74px; height: 20px; border-radius: 20px; background: #22d3ee; margin-top: 6px; }
+.lp-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-top: 10px; }
+.lp-strip i { height: 36px; border-radius: 6px; background: linear-gradient(135deg, #dcebf8, #b7d3ea); }
+.demos-note { max-width: 760px; }
+
 .package-link { margin-top: 14px; font-size: 12.5px; }
 .package-link a { color: var(--cyan); text-decoration: none; border-bottom: 1px solid rgba(34, 211, 238, .35); padding-bottom: 2px; }
 .package-link a:hover { border-bottom-color: var(--cyan); }

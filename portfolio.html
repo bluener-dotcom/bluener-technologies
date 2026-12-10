@@ -23,11 +23,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=22">
+  <link rel="stylesheet" href="assets/css/styles.css?v=23">
   <script>
     (function () {
       var l = "ar";
       try { l = localStorage.getItem("bluener-lang") || "ar"; } catch (e) {}
+      try {
+        var fromUrl = new URLSearchParams(location.search).get("lang");
+        if (fromUrl === "ar" || fromUrl === "en") {
+          l = fromUrl;
+          try { localStorage.setItem("bluener-lang", l); } catch (e2) {}
+        }
+      } catch (e3) {}
       var h = document.documentElement;
       h.setAttribute("lang", l);
       h.setAttribute("dir", l === "ar" ? "rtl" : "ltr");
@@ -197,6 +204,40 @@
             <p class="project-role" data-i18n="adminMetaRole">Built by Bluener as a demo, not a client engagement. The demo itself is in Arabic.</p>
           </div>
         </article>
+
+        <article class="project-card reveal" style="margin-top:26px">
+          <div class="project-art" aria-hidden="true">
+            <div class="project-browser">
+              <div class="browser-bar"><i></i><i></i><i></i><span data-i18n="demoBarZulal">demo landing page</span></div>
+              <div class="lp-layout">
+                <div class="lp-hero">
+                  <span class="lp-line lp-line-a"></span>
+                  <span class="lp-line lp-line-b"></span>
+                  <span class="lp-cta"></span>
+                </div>
+                <div class="lp-strip"><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <span class="project-orbit"></span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag" data-i18n="zulalTag">DEMO BUILT BY BLUENER</span>
+            <h3 data-i18n="zulalTitle">Zulal Home</h3>
+            <p data-i18n="zulalText">A landing page demo for an invented water-filter brand: one page that states the problem, shows the product, the offer and the questions people ask, and ends with a free-check booking.</p>
+            <p class="package-link"><a href="services.html#pricing" data-i18n="zulalPackage">Shows what the Landing page package delivers</a></p>
+            <div class="project-actions">
+              <a class="button button-small project-visit" href="https://bluener-dotcom.github.io/zulal-launch/" target="_blank" rel="noopener"><span data-i18n="zulalVisit">Open the demo</span><span class="visit-arrow" aria-hidden="true">&#8599;</span></a>
+              <a class="button button-small button-ghost project-request" href="contact.html?project=zulal#project-form"><span data-i18n="reqSimilar">Request a similar project</span></a>
+            </div>
+            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <p class="project-role" data-i18n="zulalMetaRole">Built by Bluener as a demo, not a client engagement. The demo itself is in Arabic.</p>
+          </div>
+        </article>
+
+        <div class="notice reveal demos-note" style="margin-top:26px">
+          <strong data-i18n="demosNoteTitle">Everything here can be changed</strong>
+          <p style="margin-top:8px" data-i18n="demosNote">Content, sections, colours and the name on the page are all replaceable. Each demo is a starting point for your own project, not a fixed template.</p>
+        </div>
       </div>
     </section>
 
@@ -270,8 +311,8 @@
     <span class="wa-float-text" data-i18n="waLabel">Chat on WhatsApp</span>
   </a>
 
-  <script src="assets/js/i18n.js?v=23"></script>
+  <script src="assets/js/i18n.js?v=24"></script>
   <script src="assets/js/config.js?v=17"></script>
-  <script src="assets/js/main.js?v=14"></script>
+  <script src="assets/js/main.js?v=15"></script>
 </body>
 </html>
