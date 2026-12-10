@@ -12,6 +12,9 @@ services.html       Services, with what each one includes and what it costs
 portfolio.html      Portfolio: four demos we built ourselves
 about.html          About us
 contact.html        Contact and the project request form
+ar/                 The same five pages in Arabic, each with its own address
+                    (ar/, ar/services.html, and so on), so search engines index
+                    the Arabic text under an Arabic page title
 team.html           Redirect to the home page (kept so old links still work)
 sitemap.xml         Page list for search engines
 robots.txt          Crawler rules and the sitemap location
@@ -30,6 +33,21 @@ EDITING
 
 After changing styles.css, i18n.js or main.js, raise the ?v= number on that
 file in the five pages so returning visitors get the new version.
+
+The Arabic pages under ar/ are generated, not hand-edited. After changing any
+copy in i18n.js, or editing an English page, run this from the folder above:
+
+    node tools/build-ar.mjs
+
+It rewrites ar/*.html with the Arabic text already in the HTML (so a crawler
+that does not run JavaScript still reads Arabic), and refreshes the hreflang
+links that tie each English page to its Arabic counterpart. It needs Node.js,
+which is only used on your own machine: the published site has no build step.
+
+Each page names its counterpart in the other language on the <html> tag
+(data-alt-ar on the English pages, data-alt-en on the Arabic ones). That is
+what the AR / EN switch follows, and what the ?lang=ar links keep working for
+any link already in the wild.
 
 The demos linked from the portfolio live in their own repositories and are
 labelled as demos everywhere they appear. Nothing on this site takes a payment.

@@ -1,31 +1,92 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bluener-dotcom.github.io/bluener-technologies/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluener-dotcom.github.io/bluener-technologies/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluener-dotcom.github.io/bluener-technologies/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluener-dotcom.github.io/bluener-technologies/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://bluener-dotcom.github.io/bluener-technologies/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluener-dotcom.github.io/bluener-technologies/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluener-dotcom.github.io/bluener-technologies/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluener-dotcom.github.io/bluener-technologies/"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://bluener-dotcom.github.io/bluener-technologies/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluener-dotcom.github.io/bluener-technologies/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluener-dotcom.github.io/bluener-technologies/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluener-dotcom.github.io/bluener-technologies/services.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bluener-dotcom.github.io/bluener-technologies/ar/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluener-dotcom.github.io/bluener-technologies/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluener-dotcom.github.io/bluener-technologies/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluener-dotcom.github.io/bluener-technologies/services.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bluener-dotcom.github.io/bluener-technologies/portfolio.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluener-dotcom.github.io/bluener-technologies/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluener-dotcom.github.io/bluener-technologies/ar/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluener-dotcom.github.io/bluener-technologies/portfolio.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bluener-dotcom.github.io/bluener-technologies/ar/portfolio.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluener-dotcom.github.io/bluener-technologies/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluener-dotcom.github.io/bluener-technologies/ar/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluener-dotcom.github.io/bluener-technologies/portfolio.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bluener-dotcom.github.io/bluener-technologies/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluener-dotcom.github.io/bluener-technologies/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluener-dotcom.github.io/bluener-technologies/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluener-dotcom.github.io/bluener-technologies/about.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bluener-dotcom.github.io/bluener-technologies/ar/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluener-dotcom.github.io/bluener-technologies/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluener-dotcom.github.io/bluener-technologies/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluener-dotcom.github.io/bluener-technologies/about.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bluener-dotcom.github.io/bluener-technologies/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluener-dotcom.github.io/bluener-technologies/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluener-dotcom.github.io/bluener-technologies/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluener-dotcom.github.io/bluener-technologies/contact.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bluener-dotcom.github.io/bluener-technologies/ar/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluener-dotcom.github.io/bluener-technologies/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluener-dotcom.github.io/bluener-technologies/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluener-dotcom.github.io/bluener-technologies/contact.html"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

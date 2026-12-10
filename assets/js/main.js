@@ -61,9 +61,36 @@
     document.dispatchEvent(new CustomEvent("bluener:lang", { detail: lang }));
   }
 
+  /* Each page names its counterpart in the other language on <html>:
+     data-alt-ar on the English pages, data-alt-en on the Arabic ones. The
+     switch follows that link, so choosing Arabic on /services.html lands on
+     /ar/services.html rather than reloading the same page in Arabic. A page
+     with no counterpart falls back to switching in place. */
+  function counterpartHref(target) {
+    var href = html.getAttribute("data-alt-" + target) ||
+      (document.body && document.body.getAttribute("data-alt-" + target));
+    if (!href) return null;
+    var query = "";
+    try {
+      var params = new URLSearchParams(location.search);
+      params.delete("lang");
+      query = params.toString();
+    } catch (e) {}
+    var hash = location.hash || "";
+    if (query) href += (href.indexOf("?") > -1 ? "&" : "?") + query;
+    return href + hash;
+  }
+
   document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
     btn.addEventListener("click", function () {
-      applyLanguage(btn.getAttribute("data-lang-btn"), true);
+      var target = btn.getAttribute("data-lang-btn");
+      var href = target === lang ? null : counterpartHref(target);
+      if (href) {
+        try { localStorage.setItem(LANG_KEY, target); } catch (e) {}
+        location.href = href;
+        return;
+      }
+      applyLanguage(target, true);
     });
   });
 
