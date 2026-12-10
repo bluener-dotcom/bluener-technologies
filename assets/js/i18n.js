@@ -465,19 +465,19 @@ const translations = {
     inactiveText: "It cannot send messages until the company access key is added. Please email us directly at",
 
     /* -------------------------------------------------------------- titles */
-    titleHome: "Bluener Technologies — Building What Comes Next",
-    titleServices: "Services — Bluener Technologies",
-    titlePortfolio: "Portfolio — Bluener Technologies",
-    titleAbout: "About Us — Bluener Technologies",
+    titleHome: "Website design and development in Egypt | Bluener Technologies",
+    titleServices: "Websites, UI/UX design and online stores | Bluener Technologies",
+    titlePortfolio: "Portfolio: four working website demos | Bluener Technologies",
+    titleAbout: "About us | Bluener Technologies",
     titleTeam: "Our Team — Bluener Technologies",
-    titleContact: "Contact — Bluener Technologies",
+    titleContact: "Start a project | Bluener Technologies",
 
-    descHome: "Bluener Technologies builds websites, digital solutions and user experiences for businesses and individuals.",
-    descServices: "Web development, UI/UX design and e-commerce solutions from Bluener Technologies.",
-    descPortfolio: "The work of the Bluener Technologies team, including clearly labelled concept projects.",
-    descAbout: "Who Bluener Technologies is, what it stands for and how it works.",
+    descHome: "Bluener Technologies builds company websites, admin dashboards and online stores in Egypt. We agree the scope in writing before the first line of code, and reply to every request within one working day.",
+    descServices: "Web development, UI/UX design and e-commerce builds, each with what it includes and what it costs. Websites start from 6,000 EGP, with maintenance after the site is live.",
+    descPortfolio: "Four demos we built ourselves: a store with its admin panel, an academy site and a landing page. Screenshots and a short walk-through of each, all labelled as demos.",
+    descAbout: "Who Bluener Technologies is, how we scope a project before any code is written, and what we hold ourselves to on every build.",
     descTeam: "The roles inside the Bluener Technologies team and what each one is responsible for.",
-    descContact: "Send a project request to Bluener Technologies.",
+    descContact: "Send a project request and get a written reply within one working day. Tell us what the site needs to do, or message us on WhatsApp.",
     /* ===== FOUNDING OFFER COPY — START ====================================
        The only place the founding offer is written, in this language. It is
        shown while <body> in services.html carries data-offer="on", which
@@ -956,19 +956,19 @@ const translations = {
     inactiveText: "لا يستطيع إرسال الرسائل قبل إضافة مفتاح الشركة. يرجى مراسلتنا مباشرة على",
 
     /* -------------------------------------------------------------- titles */
-    titleHome: "Bluener Technologies — نبني ما هو قادم",
-    titleServices: "الخدمات — Bluener Technologies",
-    titlePortfolio: "أعمالنا — Bluener Technologies",
-    titleAbout: "من نحن — Bluener Technologies",
+    titleHome: "تصميم وتطوير مواقع في مصر | Bluener Technologies",
+    titleServices: "تطوير المواقع وتصميم الواجهات والمتاجر | Bluener Technologies",
+    titlePortfolio: "أعمالنا: أربعة نماذج عمل نعرضها | Bluener Technologies",
+    titleAbout: "من نحن | Bluener Technologies",
     titleTeam: "الفريق — Bluener Technologies",
-    titleContact: "تواصل معنا — Bluener Technologies",
+    titleContact: "ابدأ مشروعك | Bluener Technologies",
 
-    descHome: "Bluener Technologies تطوّر مواقع الويب والحلول الرقمية وتجارب المستخدم للشركات والأفراد.",
-    descServices: "تطوير المواقع، وتصميم واجهات وتجربة المستخدم، وحلول التجارة الإلكترونية من Bluener Technologies.",
-    descPortfolio: "أعمال فريق Bluener Technologies، بما فيها المشاريع التجريبية الموضّحة بوضوح.",
-    descAbout: "من هي Bluener Technologies، وبماذا تؤمن، وكيف تعمل.",
+    descHome: "Bluener Technologies تبني مواقع الشركات ولوحات التحكم والمتاجر الإلكترونية في مصر. نتفق على نطاق العمل كتابةً قبل أول سطر كود، ونرد على كل طلب خلال يوم عمل واحد.",
+    descServices: "تطوير مواقع، وتصميم واجهات وتجربة مستخدم، ومتاجر إلكترونية، مع ما تشمله كل خدمة وسعرها. المواقع تبدأ من 6,000 جنيه، والصيانة بعد أن يصبح الموقع جاهزًا.",
+    descPortfolio: "أربعة نماذج بنيناها بأنفسنا: متجر مع لوحة تحكمه، وموقع أكاديمية، وصفحة هبوط، مع صور وجولة قصيرة داخل كل واحد، وكلها موضّحة كنماذج.",
+    descAbout: "من هي Bluener Technologies، وكيف نحدد نطاق المشروع قبل كتابة أي كود، وما نتعهد به في كل عمل.",
     descTeam: "الأدوار داخل فريق Bluener Technologies ومسؤولية كل دور.",
-    descContact: "أرسل طلب مشروع إلى Bluener Technologies.",
+    descContact: "أرسل تفاصيل مشروعك ويصلك رد مكتوب خلال يوم عمل واحد. اذكر ما يحتاجه الموقع، أو راسلنا على واتساب.",
     /* ===== FOUNDING OFFER COPY — START ====================================
        The only place the founding offer is written, in this language. It is
        shown while <body> in services.html carries data-offer="on", which
